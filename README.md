@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-22 18:26:24 UTC_
+_Updated: 2026-11-23 22:33:16 UTC_
 
-### Swirls and Colors on Jupiter from Juno
+### The Emergence of Dark Nebula Lynds 1251
 
-![Swirls and Colors on Jupiter from Juno](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/JupiterSwirls_JunoBrealey_3709.jpg?w=3709&h=2772&fit=clip)
+![The Emergence of Dark Nebula Lynds 1251](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Ldn1251Comparison_Cruz_2160.jpg?w=2160&h=2700&fit=clip)
 
-What creates the colors in Jupiter's clouds? No one is sure. The thick atmosphere of Jupiter is mostly hydrogen and helium, elements which are colorless at the low temperatures of the Jovian cloud tops. Which trace molecules provide the colors remains a topic of research, although small amounts of ammonium hydrosulfide are one leading candidate. What is clear from the featured color-enhanced image -- and many similar images -- is that lighter clouds are typically higher up than darker ones. Pictured, light clouds swirl around reddish regions toward the lower right, while they appear to cover over some darker domains on the upper right. The featured image was taken by the robotic Juno spacecraft in 2018 during its 14th low pass over Jupiter. Juno continues in its looping elliptical orbit, swooping near the huge planet every 33 days and exploring a slightly different sector each time around.
+If you stare into space for a long time, what might you see? At first, you might only see the usual brightest stars, but if your eyes (or camera) could continue to collect light, you would see increasingly more. In the direction of the featured image, after only a few minutes, you would begin to notice some regions without stars. As your staring continued, the dark region would become better defined, and after a full 20 hours, you would notice a strange dark structure. To celebrate, you use digital processing to brighten the image and enhance the colors. At the end, you might have an excellent image of Lynds 1251 (LDN 1251), a star-forming region laced with opaque brown-appearing interstellar dust. Also known as the Rotten Fish Nebula, LDN 1251 is home not only to young stars and dust, but also, your long staring indicates, energetic shock waves, fast stellar winds, and powerfully beamed jets.
 
 
 ---
@@ -15,36 +15,36 @@ What creates the colors in Jupiter's clouds? No one is sure. The thick atmospher
 
 ### Dictionary.com
 
-**bamboozle** _verb_ • /[bam-boo-zuhl]/
+**pulchritude** _noun_ • /[puhl-kri-tood]/
 
-to deceive or get the better of someone by trickery
+physical beauty
 
-To bamboozle someone is to fool them through trickery, probably leaving them wondering how they fell for it. The word has a playful sound that can make the deception seem more mischievous than sinister. A clever card trick might bamboozle you for a minute, but losing your money to a scam calls for another word entirely.
+Pulchritude is a formal word for physical beauty. Its sound may not strike everyone as especially graceful, which gives it a funny contrast to what it describes. Calling someone a person of great pulchritude is a great compliment... if they know what it means.
 
-> _She managed to bamboozle her little brother into doing all of her after-school chores._
+> _All the courtiers were awestruck by the queen's pulchritude during the grand celebration._
 
 ### Britannica
 
-**indulge** _verb_
+**supine** _adjective_
 
-To allow oneself or another to enjoy a particular pleasure or desire, often without restraint.
+Lying on one's back, face upward.
 
-> _After a long week, she decided to indulge in a relaxing bubble bath and a good book._
+> _The patient lay supine on the operating table, awaiting the procedure._
 
-_Similar: Pamper, Gratify, Spoil_  •  _Opposite: Deny, Restrain, Deprive_
+_Similar: recumbent, horizontal_  •  _Opposite: prone, erect_
 
-> _"She had been forced to indulge her mother in an unreserved communication."_
+> _"A speck, a mist, a shape, I wist! And still my body was supine, And my heart beat on, though I had felt no pain."_
 >
-> — **Jane Austen**, Pride and Prejudice (1813)
+> — **Samuel Taylor Coleridge**, The Rime of the Ancient Mariner (1798)
 
 ### Merriam-Webster
 
-**copacetic** _adjective_ • /koh-puh-SET-ik/
+**optimization** _noun_ • /ahp-tuh-muh-ZAY-shun/
 
-Very satisfactory
+The act of making something as good or effective as possible
 
-> _Worry not: I assure you that everything’s copacetic._
+> _She traded in her old phone for a newer model that offered improved battery optimization and better camera performance._
 
-> “We will be blessed with a second lunar eclipse on this night, but it won’t quite be total: at maximum, a little more than 90 percent of the moon will fall into Earth’s shadow. The event will start at 10:35 P.M. EDT, and the maximum eclipse will occur just after midnight. It won’t be as cool as the March eclipse, but the timing will be a lot more copacetic.” — Phil Plait, Scientific American, 9 Jan. 2026
+> "For better or worse, my notes app is the piece of technology closest to looking like the inside of my brain: a bit chaotic, annoyingly detail-oriented, and perhaps perpetually nostalgic. While handwritten to-do lists hold my life together, my notes app contains the catch-all, the weird (one that simply says 'possum'), and the important (a list of people's birthdays) coexisting. Somehow, the mess of my notes resists all forms of optimization, or even coherence." — Rainesford Stauffer, Time, 24 July 2026
 
-_Copacetic (with many variant spellings) is probably better known for competing theories of its origin than for any record of unconscious everyday use in American English. The first written occurrence of the word thus far detected (as copasetic) is in A Man for the Ages, a novel about the young Abraham Lincoln in rural Illinois written by Irving Bacheller and published in 1919. In the book the word is used twice by a character named Mrs. Lukins, noted for her idiosyncratic speech. Bacheller emphasizes that this word and coralapus are her peculiar property: “For a long time the word ‘coralapus’ had been a prized possession of Mrs. Lukins. … There was one other word in her lexicon which was in the nature of a jewel to be used only on special occasions. It was the word ‘copasetic.’” While coralapus passed into oblivion after the novel, it was only the beginning for copasetic—though it is far from certain that Bacheller coined the word. Until more evidence appears the origin of copacetic remains obscure._
+_Optimization started its journey toward perfection in the mid-19th century. It comes from optimize, a word first used in the early part of that same century with the meaning "to make the best or most of." In basic applications, optimization refers to the act or process of making something as good as it can be. In the 21st century, it has seen much use in technical contexts having to do with attaining the best possible functionality, as in "network optimization" and "search engine optimization" (SEO). Like the words optimum and optimism (which refer, respectively, to the amount or degree of something that is best or most effective, and to a feeling or belief that good things will happen in the future), optimize and optimization come from the Latin optimus, meaning "best."_
