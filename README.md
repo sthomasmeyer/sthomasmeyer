@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-23 22:33:16 UTC_
+_Updated: 2026-11-24 21:05:18 UTC_
 
-### The Emergence of Dark Nebula Lynds 1251
+### Galaxies Battle in the NGC 7771 Group
 
-![The Emergence of Dark Nebula Lynds 1251](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Ldn1251Comparison_Cruz_2160.jpg?w=2160&h=2700&fit=clip)
+![Galaxies Battle in the NGC 7771 Group](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/NGC7771group_Marinoni_1179.jpg?w=1179&h=1422&fit=clip)
 
-If you stare into space for a long time, what might you see? At first, you might only see the usual brightest stars, but if your eyes (or camera) could continue to collect light, you would see increasingly more. In the direction of the featured image, after only a few minutes, you would begin to notice some regions without stars. As your staring continued, the dark region would become better defined, and after a full 20 hours, you would notice a strange dark structure. To celebrate, you use digital processing to brighten the image and enhance the colors. At the end, you might have an excellent image of Lynds 1251 (LDN 1251), a star-forming region laced with opaque brown-appearing interstellar dust. Also known as the Rotten Fish Nebula, LDN 1251 is home not only to young stars and dust, but also, your long staring indicates, energetic shock waves, fast stellar winds, and powerfully beamed jets.
+After this galaxy battle, only one galaxy will remain. Already visible in the featured picture are rings and faint star swirls from previous gravitational encounters. Known collectively as the NGC 7771 Group, these galaxies lie almost 200 million light-years away toward the high-flying constellation Pegasus. The largest galaxy, barred spiral NGC 7771 on the lower right, is itself about 75,000 light-years across, and the galaxy on the upper left is spiral NGC 7769, which is almost as large. As these and other smaller galaxies make repeated close passages, they will all likely merge into one very large galaxy. Playing out over billions of years, the merger process is understood to be a normal part of the evolution of galaxies. Studying galaxy clashes like this helps humanity to better understand the possible merger between our own Milky Way and Andromeda galaxies.
 
 
 ---
@@ -15,36 +15,38 @@ If you stare into space for a long time, what might you see? At first, you might
 
 ### Dictionary.com
 
-**pulchritude** _noun_ • /[puhl-kri-tood]/
+**tremulous** _adjective_ • /[trem-yuh-luhs]/
 
-physical beauty
+characterized by trembling, as from fear or nervousness
 
-Pulchritude is a formal word for physical beauty. Its sound may not strike everyone as especially graceful, which gives it a funny contrast to what it describes. Calling someone a person of great pulchritude is a great compliment... if they know what it means.
+Tremulous describes something that trembles or quivers, often because of fear or nervousness. The word may suggest a slight, involuntary unsteadiness rather than an obvious loss of control. A cheerful toast can come out tremulous when all eyes are suddenly on the speaker.
 
-> _All the courtiers were awestruck by the queen's pulchritude during the grand celebration._
+> _His tremulous voice revealed how nervous he was to speak in front of the crowd._
 
 ### Britannica
 
-**supine** _adjective_
+**serenade** _verb_
 
-Lying on one's back, face upward.
+To sing or play a musical piece, typically a love song, outdoors at night for someone, often as a romantic gesture.
 
-> _The patient lay supine on the operating table, awaiting the procedure._
+> _He planned to serenade his beloved with a guitar beneath her window, hoping to win her heart._
 
-_Similar: recumbent, horizontal_  •  _Opposite: prone, erect_
+_Similar: croon, warble, entertain_
 
-> _"A speck, a mist, a shape, I wist! And still my body was supine, And my heart beat on, though I had felt no pain."_
+> _"At last, after a long silence, he began to serenade her with a song of his own composition, which, though not very musical, was full of tender and passionate expressions."_
 >
-> — **Samuel Taylor Coleridge**, The Rime of the Ancient Mariner (1798)
+> — **Miguel de Cervantes Saavedra**, Don Quixote (1605)
 
 ### Merriam-Webster
 
-**optimization** _noun_ • /ahp-tuh-muh-ZAY-shun/
+**dubious** _adjective_ • /DOO-bee-us/
 
-The act of making something as good or effective as possible
+Feeling doubt about something
 
-> _She traded in her old phone for a newer model that offered improved battery optimization and better camera performance._
+> _Despite having some late-season success, we were dubious about the likelihood of our team making the playoffs._
+>
+> _The miraculous revival of their company was achieved through dubious means._
 
-> "For better or worse, my notes app is the piece of technology closest to looking like the inside of my brain: a bit chaotic, annoyingly detail-oriented, and perhaps perpetually nostalgic. While handwritten to-do lists hold my life together, my notes app contains the catch-all, the weird (one that simply says 'possum'), and the important (a list of people's birthdays) coexisting. Somehow, the mess of my notes resists all forms of optimization, or even coherence." — Rainesford Stauffer, Time, 24 July 2026
+> “In ‘The Music Man,’ ... River City, Iowa, comes alive in a whirl of brass, choreography, bright costumes and the bustling energy of a community discovering that maybe it has a little more music in it than anyone realized. ... At the center of it all is a con man with a silver tongue, a dubious plan and an unexpected weakness for the town librarian.” — Vincent Harris, The Post and Courier (Charleston, South Carolina), 12 Oct. 2026
 
-_Optimization started its journey toward perfection in the mid-19th century. It comes from optimize, a word first used in the early part of that same century with the meaning "to make the best or most of." In basic applications, optimization refers to the act or process of making something as good as it can be. In the 21st century, it has seen much use in technical contexts having to do with attaining the best possible functionality, as in "network optimization" and "search engine optimization" (SEO). Like the words optimum and optimism (which refer, respectively, to the amount or degree of something that is best or most effective, and to a feeling or belief that good things will happen in the future), optimize and optimization come from the Latin optimus, meaning "best."_
+_Pop music pop quiz—which musical act had a hit with the song “Ooby Dooby”: 1950s rock-and-roll legend Roy Orbison or 1970s soft rock groovers the Doobie Brothers? Perhaps you’re dubious that the Doobies would do “Ooby Dooby.” Too obvious. On the other hand, Orbison may represent the more dubious choice if you’re an “Ooby Dooby” newbie. Regardless of which way you waffle, however, we think you’ll appreciate dubious as a word that does double duty, meaning both “uncertain or doubtful” (as in “dubious that the Doobies would do…”) and “giving rise to uncertainty as to outcome, quality, or nature” (as in “dubious choice”). And we know without a doubt that dubious comes from the Latin dubare, meaning “to hesitate in choice of opinions or courses,” which in turn shares roots with the Latin duo, meaning “two.” Oh, and if you’re still of two minds about our music quiz, the answer is Orbison._
