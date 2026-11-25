@@ -1,12 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-24 21:05:18 UTC_
+_Updated: 2026-11-25 20:26:12 UTC_
 
-### Galaxies Battle in the NGC 7771 Group
+### SPHEREx Seeing Through Dust
 
-![Galaxies Battle in the NGC 7771 Group](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/NGC7771group_Marinoni_1179.jpg?w=1179&h=1422&fit=clip)
+[![SPHEREx Seeing Through Dust](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/spherex_1.2micron.png?w=3274&h=2040&fit=clip)](https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/)
 
-After this galaxy battle, only one galaxy will remain. Already visible in the featured picture are rings and faint star swirls from previous gravitational encounters. Known collectively as the NGC 7771 Group, these galaxies lie almost 200 million light-years away toward the high-flying constellation Pegasus. The largest galaxy, barred spiral NGC 7771 on the lower right, is itself about 75,000 light-years across, and the galaxy on the upper left is spiral NGC 7769, which is almost as large. As these and other smaller galaxies make repeated close passages, they will all likely merge into one very large galaxy. Playing out over billions of years, the merger process is understood to be a normal part of the evolution of galaxies. Studying galaxy clashes like this helps humanity to better understand the possible merger between our own Milky Way and Andromeda galaxies.
+▶️ _[Watch today's Astronomy Video on NASA Science](https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/)_
+
+What is blocking the center of the Milky Way? During its 13 billion years, our Milky Way has collected a lot of dust. In contrast to the skin cells, dirt, pollen, and other debris that make up the dust behind your couch, cosmic dust is hundreds of times smaller and made of tiny compounds of oxygen, carbon, and other elements released into space when a star dies. Today’s video shows infrared light from the Milky Way’s center gathered by NASA’s SPHEREx satellite. Each false color in the video corresponds to the infrared color associated with the wavelength shown in the top left. In the near-infrared, like 1.2 microns, light gets absorbed and scatters off of dust particles. SPHEREx then sees the Galactic Center almost entirely blocked by clouds of dust. In the mid-infrared, though, light is able to pierce through the dust and reach SPHEREx. This is similar to, but not exactly, why sunsets are red!
 
 
 ---
@@ -15,38 +17,38 @@ After this galaxy battle, only one galaxy will remain. Already visible in the fe
 
 ### Dictionary.com
 
-**tremulous** _adjective_ • /[trem-yuh-luhs]/
+**weald** _noun_ • /[weeld]/
 
-characterized by trembling, as from fear or nervousness
+wooded or uncultivated country
 
-Tremulous describes something that trembles or quivers, often because of fear or nervousness. The word may suggest a slight, involuntary unsteadiness rather than an obvious loss of control. A cheerful toast can come out tremulous when all eyes are suddenly on the speaker.
+A weald is a stretch of wooded or wild countryside. The word has an old-fashioned rural feel, surviving mainly to describe swaths of rural England. Unlike a carefully landscaped park, a weald is defined by land left largely to its own devices.
 
-> _His tremulous voice revealed how nervous he was to speak in front of the crowd._
+> _Hikers navigated through the dense trees and overgrown trails of the weald._
 
 ### Britannica
 
-**serenade** _verb_
+**egotist** _noun_
 
-To sing or play a musical piece, typically a love song, outdoors at night for someone, often as a romantic gesture.
+A person excessively conceited or self-absorbed; one who believes themselves to be superior to others in importance, talent, or worth.
 
-> _He planned to serenade his beloved with a guitar beneath her window, hoping to win her heart._
+> _His constant boasting and inability to listen to others revealed him to be a true egotist._
 
-_Similar: croon, warble, entertain_
+_Similar: narcissist, boaster_  •  _Opposite: altruist, modest person_
 
-> _"At last, after a long silence, he began to serenade her with a song of his own composition, which, though not very musical, was full of tender and passionate expressions."_
+> _"He was an egotist, pure and simple, and his vanity was of the most childish sort."_
 >
-> — **Miguel de Cervantes Saavedra**, Don Quixote (1605)
+> — **Oscar Wilde**, The Picture of Dorian Gray (1890)
 
 ### Merriam-Webster
 
-**dubious** _adjective_ • /DOO-bee-us/
+**arbiter** _noun_ • /AHR-buh-ter/
 
-Feeling doubt about something
+A person with power to decide a dispute
 
-> _Despite having some late-season success, we were dubious about the likelihood of our team making the playoffs._
+> _The mayor will act as the final arbiter in any disputes between board members._
 >
-> _The miraculous revival of their company was achieved through dubious means._
+> _He is regarded as an arbiter of taste in the world of musical theater._
 
-> “In ‘The Music Man,’ ... River City, Iowa, comes alive in a whirl of brass, choreography, bright costumes and the bustling energy of a community discovering that maybe it has a little more music in it than anyone realized. ... At the center of it all is a con man with a silver tongue, a dubious plan and an unexpected weakness for the town librarian.” — Vincent Harris, The Post and Courier (Charleston, South Carolina), 12 Oct. 2026
+> "Oscar documentary favorites are starting to emerge as critics and other arbiters begin to announce their nominees and shortlists, bringing some clarity to a wide-open awards race." — Matthew Carey, Deadline, 20 Oct. 2026
 
-_Pop music pop quiz—which musical act had a hit with the song “Ooby Dooby”: 1950s rock-and-roll legend Roy Orbison or 1970s soft rock groovers the Doobie Brothers? Perhaps you’re dubious that the Doobies would do “Ooby Dooby.” Too obvious. On the other hand, Orbison may represent the more dubious choice if you’re an “Ooby Dooby” newbie. Regardless of which way you waffle, however, we think you’ll appreciate dubious as a word that does double duty, meaning both “uncertain or doubtful” (as in “dubious that the Doobies would do…”) and “giving rise to uncertainty as to outcome, quality, or nature” (as in “dubious choice”). And we know without a doubt that dubious comes from the Latin dubare, meaning “to hesitate in choice of opinions or courses,” which in turn shares roots with the Latin duo, meaning “two.” Oh, and if you’re still of two minds about our music quiz, the answer is Orbison._
+_There's no disputing the origins of arbiter: it traces back to a Latin noun, with the same spelling, referring to an eyewitness, onlooker, or person appointed to settle a dispute. Several English words having to do with judging or being a judge stem from the Latin arbiter, including arbitration, which refers to the act of judging, and especially the hearing and determination of a disputed case by an arbiter. Arbitrary, in its oldest English usage, described things that depended on choice or discretion particularly regarding the decision of a judge or a tribunal. Arbitrator functions as a synonym of arbiter, though it tends to be the preferred term for legal situations whereas arbiter is more likely to appear outside of the courtroom, as in "music critics and other arbiters of pop culture taste."_
