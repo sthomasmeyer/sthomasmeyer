@@ -1,14 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-25 20:26:12 UTC_
+_Updated: 2026-11-26 20:05:20 UTC_
 
-### SPHEREx Seeing Through Dust
+### Eye in the Sky: The Milky Way over Lençóis
 
-[![SPHEREx Seeing Through Dust](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/spherex_1.2micron.png?w=3274&h=2040&fit=clip)](https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/)
+![Eye in the Sky: The Milky Way over Lençóis](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg?w=2576&h=2276&fit=clip)
 
-▶️ _[Watch today's Astronomy Video on NASA Science](https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/)_
-
-What is blocking the center of the Milky Way? During its 13 billion years, our Milky Way has collected a lot of dust. In contrast to the skin cells, dirt, pollen, and other debris that make up the dust behind your couch, cosmic dust is hundreds of times smaller and made of tiny compounds of oxygen, carbon, and other elements released into space when a star dies. Today’s video shows infrared light from the Milky Way’s center gathered by NASA’s SPHEREx satellite. Each false color in the video corresponds to the infrared color associated with the wavelength shown in the top left. In the near-infrared, like 1.2 microns, light gets absorbed and scatters off of dust particles. SPHEREx then sees the Galactic Center almost entirely blocked by clouds of dust. In the mid-infrared, though, light is able to pierce through the dust and reach SPHEREx. This is similar to, but not exactly, why sunsets are red!
+Beauty is in the eye of the beholder. And there is much to behold in today's featured image. The Milky Way shines bright in the sky of Brazil, over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park. We can see different parts of  the Milky Way as it  apparently rotates in the sky every night and throughout the year. This composite image was taken later in the night in July from a latitude of approximately 2º south. It shows some prominent Milky Way features, such as dark dust lanes and colorful nebulas. But does the Galaxy really appear arched like a rainbow in the sky? No, this is an artifact of a picture taken with a wide-angle lens. As the Galaxy was artfully framed by the photographer, it matches the contour of the dark lagoon creating the illusion of a cosmic eye, half in space and half on the ground. Is this eye in the sky looking back at you?
 
 
 ---
@@ -17,38 +15,38 @@ What is blocking the center of the Milky Way? During its 13 billion years, our M
 
 ### Dictionary.com
 
-**weald** _noun_ • /[weeld]/
+**mirepoix** _noun_ • /[mir-pwah]/
 
-wooded or uncultivated country
+a flavoring made from diced vegetables, seasonings, herbs, and sometimes meat
 
-A weald is a stretch of wooded or wild countryside. The word has an old-fashioned rural feel, surviving mainly to describe swaths of rural England. Unlike a carefully landscaped park, a weald is defined by land left largely to its own devices.
+A mirepoix is a mixture of finely diced ingredients cooked together to build flavor in a dish. It often goes into the pot early, giving soups and sauces a savory foundation before the main ingredients are added. A good mirepoix may disappear into the finished dish, but its taste remains.
 
-> _Hikers navigated through the dense trees and overgrown trails of the weald._
+> _The chef chopped onions, carrots, and celery to prepare a savory mirepoix for the turkey soup._
 
 ### Britannica
 
-**egotist** _noun_
+**ensemble** _noun_
 
-A person excessively conceited or self-absorbed; one who believes themselves to be superior to others in importance, talent, or worth.
+A group of people or things that form a complete, coordinated unit, often referring to a musical group, a theatrical cast, or a coordinated outfit.
 
-> _His constant boasting and inability to listen to others revealed him to be a true egotist._
+> _The architect designed the new building to complement the existing ensemble of historic structures in the town square._
 
-_Similar: narcissist, boaster_  •  _Opposite: altruist, modest person_
+_Similar: collection, group, outfit_  •  _Opposite: individual, solo, single_
 
-> _"He was an egotist, pure and simple, and his vanity was of the most childish sort."_
+> _"The whole ensemble of the house, the garden, and the park, was in the highest degree agreeable."_
 >
-> — **Oscar Wilde**, The Picture of Dorian Gray (1890)
+> — **Leo Tolstoy**, Anna Karenina (1877)
 
 ### Merriam-Webster
 
-**arbiter** _noun_ • /AHR-buh-ter/
+**felicitous** _adjective_ • /fih-LISS-uh-tus/
 
-A person with power to decide a dispute
+Very well expressed or suited for some purpose or situation
 
-> _The mayor will act as the final arbiter in any disputes between board members._
+> _She had not been asked ahead of time to speak at the event, but she managed some felicitous remarks nonetheless._
 >
-> _He is regarded as an arbiter of taste in the world of musical theater._
+> _That the cousins happened to be on the same flight was a felicitous coincidence—they had no idea the other would even be traveling at that time._
 
-> "Oscar documentary favorites are starting to emerge as critics and other arbiters begin to announce their nominees and shortlists, bringing some clarity to a wide-open awards race." — Matthew Carey, Deadline, 20 Oct. 2026
+> “It’s a felicitous coincidence that the dance world pivots on the two seasons with action-verb monikers, fall and spring. The former is accompanied by swarms of students returning to classrooms and campuses, with the dance world snapping to attention in September.” — Andrew Gilbert, The East Bay (California) Times, 8 Sept. 2026
 
-_There's no disputing the origins of arbiter: it traces back to a Latin noun, with the same spelling, referring to an eyewitness, onlooker, or person appointed to settle a dispute. Several English words having to do with judging or being a judge stem from the Latin arbiter, including arbitration, which refers to the act of judging, and especially the hearing and determination of a disputed case by an arbiter. Arbitrary, in its oldest English usage, described things that depended on choice or discretion particularly regarding the decision of a judge or a tribunal. Arbitrator functions as a synonym of arbiter, though it tends to be the preferred term for legal situations whereas arbiter is more likely to appear outside of the courtroom, as in "music critics and other arbiters of pop culture taste."_
+_Before a mouse named Mickey ruled the animation scene, there was Felix—a wily black cat who is often regarded as the first cartoon star, and who became an international sensation in the early 20th century for films such as Felix in Hollywood (1923) and Comicalamities (1928). “Felix,” you might say, was a felicitous—that is, apt—name for the happy, Chaplinesque feline. Felix, after all, is a Latin word meaning “happy” or “fruitful,” and the ancestor of the English adjective felicitous, which can mean both “pleasant and delightful,” and “very well suited or expressed.” With regard to the “apt” sense of felicitous, it’s important to note that it is most often applied to someone’s actions or expressions (as in “a felicitous phrase”). In other words, no matter how fitting someone’s choice of pants may be for, say, the world premiere of a new animated movie, it would not be fitting to say “they arrived at the theater wearing felicitous pants.”_
