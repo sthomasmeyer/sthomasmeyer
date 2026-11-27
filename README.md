@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-26 20:05:20 UTC_
+_Updated: 2026-11-27 19:53:14 UTC_
 
-### Eye in the Sky: The Milky Way over Lençóis
+### The Moon Watchers
 
-![Eye in the Sky: The Milky Way over Lençóis](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg?w=2576&h=2276&fit=clip)
+![The Moon Watchers](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg?w=2023&h=2048&fit=clip)
 
-Beauty is in the eye of the beholder. And there is much to behold in today's featured image. The Milky Way shines bright in the sky of Brazil, over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park. We can see different parts of  the Milky Way as it  apparently rotates in the sky every night and throughout the year. This composite image was taken later in the night in July from a latitude of approximately 2º south. It shows some prominent Milky Way features, such as dark dust lanes and colorful nebulas. But does the Galaxy really appear arched like a rainbow in the sky? No, this is an artifact of a picture taken with a wide-angle lens. As the Galaxy was artfully framed by the photographer, it matches the contour of the dark lagoon creating the illusion of a cosmic eye, half in space and half on the ground. Is this eye in the sky looking back at you?
+On November 24, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its full phase. Known to some as a Beaver Moon, November's Full Moon was also near perigee, the closest point in its elliptical orbit around planet Earth. That made it one of the biggest and brightest Full Moons, also known as a supermoon. In fact, November's Full Moon was the first in a series of four consecutive Full Moons near perigee. So your next chance to watch a supermoon rise will be when the Cold Moon rises on December 23.
 
 
 ---
@@ -15,38 +15,36 @@ Beauty is in the eye of the beholder. And there is much to behold in today's fea
 
 ### Dictionary.com
 
-**mirepoix** _noun_ • /[mir-pwah]/
+**celesta** _noun_ • /[suh-les-tuh]/
 
-a flavoring made from diced vegetables, seasonings, herbs, and sometimes meat
+a keyboard instrument with bell-like, delicate tones
 
-A mirepoix is a mixture of finely diced ingredients cooked together to build flavor in a dish. It often goes into the pot early, giving soups and sauces a savory foundation before the main ingredients are added. A good mirepoix may disappear into the finished dish, but its taste remains.
+A celesta is a keyboard instrument known for its soft, bell-like sound. Pressing its keys sets small hammers in motion, much like a piano, but they strike metal plates instead of strings. The closely related word "celestial," meaning "heavenly," is a natural companion for the delicate sound of a celesta.
 
-> _The chef chopped onions, carrots, and celery to prepare a savory mirepoix for the turkey soup._
+> _The musician played the celesta, filling the room with an otherworldly melody._
 
 ### Britannica
 
-**ensemble** _noun_
+**marvel** _verb_
 
-A group of people or things that form a complete, coordinated unit, often referring to a musical group, a theatrical cast, or a coordinated outfit.
+To feel great surprise, wonder, or admiration, often at something extraordinary or beautiful.
 
-> _The architect designed the new building to complement the existing ensemble of historic structures in the town square._
+> _Tourists often marvel at the intricate carvings and grand scale of ancient temples._
 
-_Similar: collection, group, outfit_  •  _Opposite: individual, solo, single_
+_Similar: wonder, admire, gaze_  •  _Opposite: disregard, ignore_
 
-> _"The whole ensemble of the house, the garden, and the park, was in the highest degree agreeable."_
+> _"Alice began to get rather sleepy, and went on saying to herself, in a dreamy sort of way, 'Do cats eat bats?' and sometimes, 'Do bats eat cats?' for, you see, as she couldn't answer either question, it didn't much matter which way she put it. She felt that she had never been so much surprised in her life, and she marveled at the strange things she saw."_
 >
-> — **Leo Tolstoy**, Anna Karenina (1877)
+> — **Lewis Carroll**, Alice's Adventures in Wonderland (1865)
 
 ### Merriam-Webster
 
-**felicitous** _adjective_ • /fih-LISS-uh-tus/
+**injunction** _noun_ • /in-JUNK-shun/
 
-Very well expressed or suited for some purpose or situation
+A court order to do or not do something
 
-> _She had not been asked ahead of time to speak at the event, but she managed some felicitous remarks nonetheless._
->
-> _That the cousins happened to be on the same flight was a felicitous coincidence—they had no idea the other would even be traveling at that time._
+> _We requested an injunction with hopes of preserving the historic landmark._
 
-> “It’s a felicitous coincidence that the dance world pivots on the two seasons with action-verb monikers, fall and spring. The former is accompanied by swarms of students returning to classrooms and campuses, with the dance world snapping to attention in September.” — Andrew Gilbert, The East Bay (California) Times, 8 Sept. 2026
+> “… an Indiana Circuit Court judge in September granted him and a group of former college athletes a preliminary injunction that would allow an additional year of eligibility.” — Matt Murshel, The Orlando Sentinel, 19 Oct. 2026
 
-_Before a mouse named Mickey ruled the animation scene, there was Felix—a wily black cat who is often regarded as the first cartoon star, and who became an international sensation in the early 20th century for films such as Felix in Hollywood (1923) and Comicalamities (1928). “Felix,” you might say, was a felicitous—that is, apt—name for the happy, Chaplinesque feline. Felix, after all, is a Latin word meaning “happy” or “fruitful,” and the ancestor of the English adjective felicitous, which can mean both “pleasant and delightful,” and “very well suited or expressed.” With regard to the “apt” sense of felicitous, it’s important to note that it is most often applied to someone’s actions or expressions (as in “a felicitous phrase”). In other words, no matter how fitting someone’s choice of pants may be for, say, the world premiere of a new animated movie, it would not be fitting to say “they arrived at the theater wearing felicitous pants.”_
+_Injunction, injunction, what’s your function? When it first joined the English language in the 1400s, injunction referred to an authoritative command, and in the following century it developed a legal second sense applying specifically to a court order. Both of these meanings are still in use. Injunction ultimately comes from the Latin verb injungere (“to enjoin,” i.e., to issue an authoritative command or order), which in turn is based on jungere, meaning “to join”: it is joined as a jungere descendant by several words including junction, conjunction, enjoin, and join._
