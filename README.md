@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-27 19:53:14 UTC_
+_Updated: 2026-11-28 18:51:39 UTC_
 
-### The Moon Watchers
+### Apollo 17 VIP Site Anaglyph
 
-![The Moon Watchers](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg?w=2023&h=2048&fit=clip)
+![Apollo 17 VIP Site Anaglyph](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=2015&h=2172&fit=clip)
 
-On November 24, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its full phase. Known to some as a Beaver Moon, November's Full Moon was also near perigee, the closest point in its elliptical orbit around planet Earth. That made it one of the biggest and brightest Full Moons, also known as a supermoon. In fact, November's Full Moon was the first in a series of four consecutive Full Moons near perigee. So your next chance to watch a supermoon rise will be when the Cold Moon rises on December 23.
+Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon.
 
 
 ---
@@ -15,36 +15,36 @@ On November 24, all denizens of our fair planet could watch the Moon rise opposi
 
 ### Dictionary.com
 
-**celesta** _noun_ • /[suh-les-tuh]/
+**ixnay** _adverb_ • /[iks-nay]/
 
-a keyboard instrument with bell-like, delicate tones
+used to express rejection or refusal
 
-A celesta is a keyboard instrument known for its soft, bell-like sound. Pressing its keys sets small hammers in motion, much like a piano, but they strike metal plates instead of strings. The closely related word "celestial," meaning "heavenly," is a natural companion for the delicate sound of a celesta.
+Ixnay is a playful way to express rejection or refusal. The word began as the Pig Latin form of "nix," but it managed to escape the language game and become English slang in its own right. If a plan needs a quick veto, a brisk ixnay gets the point across with a little extra personality.
 
-> _The musician played the celesta, filling the room with an otherworldly melody._
+> _Ixnay on taking the highway today because the construction has traffic backed up for miles._
 
 ### Britannica
 
-**marvel** _verb_
+**diverge** _verb_ • /dəˈvɜːrdʒ/
 
-To feel great surprise, wonder, or admiration, often at something extraordinary or beautiful.
+To move or extend in different directions from a common point; to become different or separate.
 
-> _Tourists often marvel at the intricate carvings and grand scale of ancient temples._
+> _Their career paths began to diverge significantly after they graduated from the same university._
 
-_Similar: wonder, admire, gaze_  •  _Opposite: disregard, ignore_
+_Similar: separate, deviate, branch off_  •  _Opposite: converge, meet, unite_
 
-> _"Alice began to get rather sleepy, and went on saying to herself, in a dreamy sort of way, 'Do cats eat bats?' and sometimes, 'Do bats eat cats?' for, you see, as she couldn't answer either question, it didn't much matter which way she put it. She felt that she had never been so much surprised in her life, and she marveled at the strange things she saw."_
+> _"Two roads diverged in a yellow wood,And sorry I could not travel bothAnd be one traveler, long I stoodAnd looked down one as far as I couldTo where it bent in the undergrowth;"_
 >
-> — **Lewis Carroll**, Alice's Adventures in Wonderland (1865)
+> — **Robert Frost**, The Road Not Taken (1916)
 
 ### Merriam-Webster
 
-**injunction** _noun_ • /in-JUNK-shun/
+**parse** _verb_ • /PARSS/
 
-A court order to do or not do something
+To study (something) by looking at its parts closely
 
-> _We requested an injunction with hopes of preserving the historic landmark._
+> _The lawyer meticulously parsed the wording of the final contract to be sure that her client would get all that he was asking for._
 
-> “… an Indiana Circuit Court judge in September granted him and a group of former college athletes a preliminary injunction that would allow an additional year of eligibility.” — Matt Murshel, The Orlando Sentinel, 19 Oct. 2026
+> "The stakes will be high for the summit, and every word out of each leader's mouth will be parsed." — Kevin Breuninger, CNBC, 12 May 2026
 
-_Injunction, injunction, what’s your function? When it first joined the English language in the 1400s, injunction referred to an authoritative command, and in the following century it developed a legal second sense applying specifically to a court order. Both of these meanings are still in use. Injunction ultimately comes from the Latin verb injungere (“to enjoin,” i.e., to issue an authoritative command or order), which in turn is based on jungere, meaning “to join”: it is joined as a jungere descendant by several words including junction, conjunction, enjoin, and join._
+_If parse brings up memories of learning about nouns, verbs, and other parts of speech in school, you've done your homework regarding this word. Parsing sentences, after all, is part and parcel of learning to read and write. Parse comes from the first element of the Latin term for "part of speech," pars orationis. It's an old word that has been used since at least the mid-1500s, but it took another couple centuries for parse to graduate to its extended, non-grammar-related sense of "to examine in a minute way" or "to analyze critically." Remember this extended sense, and you'll really be at the head of the class._
