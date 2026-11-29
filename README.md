@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-28 18:51:39 UTC_
+_Updated: 2026-11-29 19:09:42 UTC_
 
-### Apollo 17 VIP Site Anaglyph
+### Barnard 68: Dark Molecular Cloud
 
-![Apollo 17 VIP Site Anaglyph](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=2015&h=2172&fit=clip)
+![Barnard 68: Dark Molecular Cloud](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=4000&h=4000&fit=clip)
 
-Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon.
+Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular clouds like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form. In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light.
 
 
 ---
@@ -15,36 +15,36 @@ Get out your red/blue glasses and check out this stereo scene from Taurus-Littro
 
 ### Dictionary.com
 
-**ixnay** _adverb_ • /[iks-nay]/
+**rutilant** _adjective_ • /[root-l-uhnt]/
 
-used to express rejection or refusal
+glowing or glittering with ruddy or golden light
 
-Ixnay is a playful way to express rejection or refusal. The word began as the Pig Latin form of "nix," but it managed to escape the language game and become English slang in its own right. If a plan needs a quick veto, a brisk ixnay gets the point across with a little extra personality.
+A fiery sunset, a field of golden leaves, or sunlight reflecting off a rippling lake might all be described as rutilant. This adjective means "glowing with a reddish or golden light." Use rutilant to describe anything that catches your eye with a warm, radiant gleam.
 
-> _Ixnay on taking the highway today because the construction has traffic backed up for miles._
+> _Her rutilant copper hair shimmered brilliantly under the afternoon sunlight._
 
 ### Britannica
 
-**diverge** _verb_ • /dəˈvɜːrdʒ/
+**origami** _noun_
 
-To move or extend in different directions from a common point; to become different or separate.
+The Japanese art of folding paper into decorative shapes, often representing animals or objects, without cutting or gluing.
 
-> _Their career paths began to diverge significantly after they graduated from the same university._
+> _Her intricate origami crane, crafted from a single sheet of paper, was a testament to patience and skill._
 
-_Similar: separate, deviate, branch off_  •  _Opposite: converge, meet, unite_
+_Similar: paper folding, papercraft_
 
-> _"Two roads diverged in a yellow wood,And sorry I could not travel bothAnd be one traveler, long I stoodAnd looked down one as far as I couldTo where it bent in the undergrowth;"_
+> _"Origami, the Japanese art of paper folding, has a long and fascinating history. It is a creative and relaxing pastime that can be enjoyed by people of all ages."_
 >
-> — **Robert Frost**, The Road Not Taken (1916)
+> — **Robert Harbin**, Origami: The Art of Paperfolding (1969)
 
 ### Merriam-Webster
 
-**parse** _verb_ • /PARSS/
+**extraneous** _adjective_ • /ek-STRAY-nee-us/
 
-To study (something) by looking at its parts closely
+Not forming an essential part
 
-> _The lawyer meticulously parsed the wording of the final contract to be sure that her client would get all that he was asking for._
+> _The woman who reported the robbery kept bringing up extraneous facts, such as what she’d had for lunch._
 
-> "The stakes will be high for the summit, and every word out of each leader's mouth will be parsed." — Kevin Breuninger, CNBC, 12 May 2026
+> “Though it was much maligned and mocked during its years of initial publication, The American Spelling Book nonetheless had a profound pedagogical effect throughout the young nation, even as editors initially refused to part with all of those extraneous ‘U’s’ and double vowels that proliferate in British English.” — Ed Simon, Literary Hub, 1 July 2026
 
-_If parse brings up memories of learning about nouns, verbs, and other parts of speech in school, you've done your homework regarding this word. Parsing sentences, after all, is part and parcel of learning to read and write. Parse comes from the first element of the Latin term for "part of speech," pars orationis. It's an old word that has been used since at least the mid-1500s, but it took another couple centuries for parse to graduate to its extended, non-grammar-related sense of "to examine in a minute way" or "to analyze critically." Remember this extended sense, and you'll really be at the head of the class._
+_We’d hate to be extra, so we won’t weigh you down with a lot of extraneous information about the word extraneous. Instead, we’ll tell you that it has been a part of the English language since at least the mid-1600s, and that it comes from the Latin word extrāneus, which means “not belonging to one’s family or household; external.” Extrāneus—a combination of the Latin adverb/preposition extrā  (“outside” or “beyond”) and adjective suffix -āneus—is also the root of the English words strange and estrange. (Its influence is even more obvious in the Spanish adjective extraño, meaning “strange.”) The “outside/beyond” senses of extrā are also evident in non-extraneous English words like extraterrestrial, which refers to a creature originating from “outside” planet Earth, and extrajudicial, which describes something “beyond” what is allowed by a court._
