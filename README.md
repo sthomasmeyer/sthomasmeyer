@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-11-29 19:09:42 UTC_
+_Updated: 2026-12-01 00:00:06 UTC_
 
-### Barnard 68: Dark Molecular Cloud
+### Supermoon Before Star Cluster
 
-![Barnard 68: Dark Molecular Cloud](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=4000&h=4000&fit=clip)
+![Supermoon Before Star Cluster](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=3200&h=4000&fit=clip)
 
-Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular clouds like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form. In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light.
+Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.
 
 
 ---
@@ -15,36 +15,36 @@ Where did all the stars go? What used to be considered a hole in the sky is now 
 
 ### Dictionary.com
 
-**rutilant** _adjective_ • /[root-l-uhnt]/
+**vaporware** _noun_ • /[vay-per-wair]/
 
-glowing or glittering with ruddy or golden light
+(computer slang) a product that is promoted or marketed that may never be produced
 
-A fiery sunset, a field of golden leaves, or sunlight reflecting off a rippling lake might all be described as rutilant. This adjective means "glowing with a reddish or golden light." Use rutilant to describe anything that catches your eye with a warm, radiant gleam.
+Vaporware is something that's been announced or promoted even though it may never actually reach the market. The term is especially associated with the tech industry, where ambitious promises can appear long before a product is finished and ready to buy. With vaporware, the hype may be more real than whatever new gadget is supposedly on the way.
 
-> _Her rutilant copper hair shimmered brilliantly under the afternoon sunlight._
+> _Fans feared the video game would become vaporware after years of silence from developers._
 
 ### Britannica
 
-**origami** _noun_
+**canopy** _noun_ • //ˈkænəpi//
 
-The Japanese art of folding paper into decorative shapes, often representing animals or objects, without cutting or gluing.
+An ornamental or protective covering, often made of cloth, suspended over a bed, throne, or other area; or a natural overhead covering, such as the uppermost layer of tree branches in a forest.
 
-> _Her intricate origami crane, crafted from a single sheet of paper, was a testament to patience and skill._
+> _The ancient oak trees formed a dense, green canopy, providing cool shade for the hikers below._
 
-_Similar: paper folding, papercraft_
+_Similar: covering, awning, overhead_  •  _Opposite: floor, ground, base_
 
-> _"Origami, the Japanese art of paper folding, has a long and fascinating history. It is a creative and relaxing pastime that can be enjoyed by people of all ages."_
+> _"The moon was at the full, and its light streamed in through the uncurtained window, making a broad, silver canopy over my bed."_
 >
-> — **Robert Harbin**, Origami: The Art of Paperfolding (1969)
+> — **Charlotte Brontë**, Jane Eyre (1847)
 
 ### Merriam-Webster
 
-**extraneous** _adjective_ • /ek-STRAY-nee-us/
+**googol** _noun_ • /GOO-gul/
 
-Not forming an essential part
+The figure 1 followed by 100 zeros
 
-> _The woman who reported the robbery kept bringing up extraneous facts, such as what she’d had for lunch._
+> _In January 1997, astronomers Fred Adams and Gregory Laughlin predicted that the universe would end in a number of years equal to approximately one googol._
 
-> “Though it was much maligned and mocked during its years of initial publication, The American Spelling Book nonetheless had a profound pedagogical effect throughout the young nation, even as editors initially refused to part with all of those extraneous ‘U’s’ and double vowels that proliferate in British English.” — Ed Simon, Literary Hub, 1 July 2026
+> “A googol is said to be larger than the total number of atoms in the entire observable universe.” — The Martinsville (Virginia) Bulletin, 12 Sept. 2026
 
-_We’d hate to be extra, so we won’t weigh you down with a lot of extraneous information about the word extraneous. Instead, we’ll tell you that it has been a part of the English language since at least the mid-1600s, and that it comes from the Latin word extrāneus, which means “not belonging to one’s family or household; external.” Extrāneus—a combination of the Latin adverb/preposition extrā  (“outside” or “beyond”) and adjective suffix -āneus—is also the root of the English words strange and estrange. (Its influence is even more obvious in the Spanish adjective extraño, meaning “strange.”) The “outside/beyond” senses of extrā are also evident in non-extraneous English words like extraterrestrial, which refers to a creature originating from “outside” planet Earth, and extrajudicial, which describes something “beyond” what is allowed by a court._
+_Around 1930, American mathematician Edward Kasner found himself working with numbers as large as 10 to the 100th power—that's a one followed by 100 zeroes. While it is possible to write that number using standard scientific notation, Dr. Kasner felt that it deserved a name of its own. According to his own account, Dr. Kasner asked his nine-year-old nephew, Milton Sirotta, to pick a name, promising the boy that he would use the word in the future. Milton made up the word googol, and so the enormous number was christened. Dr. Kasner kept his promise, and the word has spread and been widely adopted by mathematicians and the general public alike._
