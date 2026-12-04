@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-03 13:16:15 UTC_
+_Updated: 2026-12-04 19:40:43 UTC_
 
-### The Dragon's Egg
+### Northern Mercury from BepiColombo
 
-![The Dragon's Egg](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip)
+![Northern Mercury from BepiColombo](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip)
 
-Here there be dragons? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg. It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara. What we see as the "egg" is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars, possibly the result of an earlier merger in a triple star system. They orbit each other so closely that they can't be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using spectroscopy allows us to tell them apart. In some East Asian stories, dragons protect treasures of wisdom instead of gold. The Dragon's Egg is helping us to improve our knowledge of the fates and properties of massive stars.
+Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near Mercury's north pole itself, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA's Mercury Planetary Orbiter and JAXA's Mercury Magnetospheric Orbiter.
 
 
 ---
@@ -15,38 +15,36 @@ Here there be dragons? There are no actual dragons in space, but the featured im
 
 ### Dictionary.com
 
-**ruction** _noun_ • /[ruhk-shuhn]/
+**sachet** _noun_ • /[sa-shay]/
 
-a disturbance or a quarrel
+a small bag containing perfuming powder, to impart a pleasant scent
 
-A ruction is a squabble or disturbance. The word is believed to have originated in Irish English as shorthand for insurrection. A ruction can take many forms, from a heated disagreement between neighbors to a noisy commotion that gets an entire crowd worked up. Whatever causes it, a ruction is usually hard to ignore!
+A sachet is a small bag or packet, often filled with fragrant materials such as dried flowers, herbs, or spices. The word comes from French, where it means "little bag." You might find a sachet hanging in a closet or nestled in a suitcase to keep belongings smelling fresh. A sachet may be small, but its scent can make a big impression.
 
-> _The town hall meeting erupted into a ruction when residents began shouting over the proposed changes._
+> _She always kept a lavender sachet in her bathroom drawer for a calming scent._
 
 ### Britannica
 
-**correspondence** _noun_ • //ˌkɔːrəˈspɒndəns//
+**outline** _noun_ • /ˈaʊtˌlaɪn/
 
-The activity of writing letters or emails, or the letters and emails themselves exchanged between people.
+A line or set of lines enclosing or indicating the shape of an object in sketch or diagram form, or a general plan providing the main features of a piece of writing or a course of action.
 
-> _She spent her entire morning sorting through a massive stack of professional correspondence._
+> _Before drafting the final chapter of her novel, she reviewed the comprehensive outline of the plot._
 
-_Similar: letters, communication, dispatches_
+_Similar: sketch, silhouette, draft_
 
-> _"It is my rule never to look into a newspaper if I can help it, and to throw all correspondence into the fire."_
+> _"He drew a faint outline of the coast upon the parchment, marking each known harbor with a steady hand."_
 >
-> — **Jane Austen**, Pride and Prejudice (1813)
+> — **Robert Louis Stevenson**, Treasure Island (1883)
 
 ### Merriam-Webster
 
-**maelstrom** _noun_ • /MAIL-strum/
+**erstwhile** _adjective_ • /ERST-wile/
 
-A powerful often violent whirlpool
+Former, previous
 
-> _He was caught in a maelstrom of emotions after the news he received over the phone._
->
-> _The ship was drawn into the maelstrom._
+> _While sad to have left his erstwhile colleagues and a job he enjoyed, Ross felt energized by the fresh opportunities afforded by a new career._
 
-> “… [Marvin] Gaye’s rendition ... was also so tender and skillful as to remake the booming song of American might and masculinity into an ode to Black musical ingenuity. By the time he was done, the home of the brave ... was any place people could plant their feet in the maelstrom of this country and be wholly themselves.” — Emily Lordi, Holding Lightning: The Life, Loves, and Art of Whitney Houston, 2026
+> "[In The Brightness by Chad Harbach] … Pella celebrates Owen’s wedding day on Block Island. But certain guests cramp her style. Katrina, an erstwhile nemesis from her school days, discomfits her by showing only kindness rather than animosity."  — Malcolm Forbes, The Christian Science Monitor, 26 Oct. 2026
 
-_The original Maelstrom, also known as the Mostenstraumen or Moskstraumen, is a channel located off the northwest coast of Norway that has dangerous tidal currents. English speakers became familiar with its (often exaggerated) perils through literature—Edgar Allan Poe wrote a story called “A Descent into the Maelstrom,” and Jules Verne’s Twenty Thousand Leagues Under the Sea has—spoiler alert—a maelstrom at its climax. The English word arrived by way of the Dutch word maelstrom, which today is spelled maalstroom. (The Dutch word combines malen, meaning “to grind,” and strom, “stream.”) English speakers have applied the word to any powerful whirlpool since the 16th century, and by the 19th century they’d begun to apply it figuratively to things or situations resembling such maelstroms in turbulence or confusion._
+_The adverb erstwhile, meaning "in the past" or "formerly," has been part of English since at least the 16th century, but it is formed from two words that are much older. It comes from the Old English words ǣr, meaning "early," and hwīl, which has the same meaning as the modern word while. (The English word ere, meaning "before," is also a descendant of ǣr.) These days erstwhile is more likely to be encountered as an adjective, as in "erstwhile friends/enemies/lovers." That adjective use is a much more recent development, having joined the language about three centuries after the adverb._
