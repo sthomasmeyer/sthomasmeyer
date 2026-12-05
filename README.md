@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-04 19:40:43 UTC_
+_Updated: 2026-12-05 19:12:06 UTC_
 
-### Northern Mercury from BepiColombo
+### MESSENGER's First Day
 
-![Northern Mercury from BepiColombo](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip)
+![MESSENGER's First Day](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip)
 
-Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near Mercury's north pole itself, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA's Mercury Planetary Orbiter and JAXA's Mercury Magnetospheric Orbiter.
+One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet.   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude meridian. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter's pioneering exploration of the rocky terrestrial world.
 
 
 ---
@@ -15,36 +15,36 @@ Mercury's shadowy north polar region is captured in this spacecraft selfie. The 
 
 ### Dictionary.com
 
-**sachet** _noun_ • /[sa-shay]/
+**tristful** _adjective_ • /[trist-fuhl]/
 
-a small bag containing perfuming powder, to impart a pleasant scent
+full of sadness; sorrowful
 
-A sachet is a small bag or packet, often filled with fragrant materials such as dried flowers, herbs, or spices. The word comes from French, where it means "little bag." You might find a sachet hanging in a closet or nestled in a suitcase to keep belongings smelling fresh. A sachet may be small, but its scent can make a big impression.
+Looking for a poetic way to express sadness? Try tristful on for size. This adjective meaning "sorrowful" dates back to the late 15th century and combines trist, an old word meaning "sad," with the suffix -ful, meaning "full of." Who knew there was such an elegant word for feeling blue?
 
-> _She always kept a lavender sachet in her bathroom drawer for a calming scent._
+> _A tristful quiet settled over the family as they packed up their childhood home._
 
 ### Britannica
 
-**outline** _noun_ • /ˈaʊtˌlaɪn/
+**scaffold** _noun_ • /SKAF-uhld/
 
-A line or set of lines enclosing or indicating the shape of an object in sketch or diagram form, or a general plan providing the main features of a piece of writing or a course of action.
+A temporary or movable platform or structure on which workers stand when building, painting, or repairing a high structure.
 
-> _Before drafting the final chapter of her novel, she reviewed the comprehensive outline of the plot._
+> _The painters climbed the metal scaffold to reach the top tier of the cathedral's exterior wall._
 
-_Similar: sketch, silhouette, draft_
+_Similar: staging, platform, gantry_
 
-> _"He drew a faint outline of the coast upon the parchment, marking each known harbor with a steady hand."_
+> _"I saw him on the scaffold, he was pale and trembling, but he walked with a steady step."_
 >
-> — **Robert Louis Stevenson**, Treasure Island (1883)
+> — **Charles Dickens**, A Tale of Two Cities (1859)
 
 ### Merriam-Webster
 
-**erstwhile** _adjective_ • /ERST-wile/
+**permeable** _adjective_ • /PER-mee-uh-bul/
 
-Former, previous
+Allowing liquids or gases to pass through
 
-> _While sad to have left his erstwhile colleagues and a job he enjoyed, Ross felt energized by the fresh opportunities afforded by a new career._
+> _The new permeable pavement helped reduce flooding in our neighborhood._
 
-> "[In The Brightness by Chad Harbach] … Pella celebrates Owen’s wedding day on Block Island. But certain guests cramp her style. Katrina, an erstwhile nemesis from her school days, discomfits her by showing only kindness rather than animosity."  — Malcolm Forbes, The Christian Science Monitor, 26 Oct. 2026
+> “When rain hits an asphalt driveway or concrete patio, it has nowhere to go. Removing or reducing the size of an impermeable surface and replacing it with something permeable like gravel, larger rocks or a garden bed will help slow and soak up water.” — Lauren Fenton, The New York Times, 10 Oct. 2026
 
-_The adverb erstwhile, meaning "in the past" or "formerly," has been part of English since at least the 16th century, but it is formed from two words that are much older. It comes from the Old English words ǣr, meaning "early," and hwīl, which has the same meaning as the modern word while. (The English word ere, meaning "before," is also a descendant of ǣr.) These days erstwhile is more likely to be encountered as an adjective, as in "erstwhile friends/enemies/lovers." That adjective use is a much more recent development, having joined the language about three centuries after the adverb._
+_“Our landscapes are ... becoming less permeable to wildlife at the precise moment animals need to move most,” writes Ben Goldfarb in his book Crossings: How Road Ecology is Shaping the Future of Our Planet. He’s describing the effects of highway infrastructure and at the same time clearly demonstrating the meaning of permeable, a word that traces back to a combination of the prefix per-, meaning “through,” and the Latin verb meare, meaning “to go” or “to pass.” Accordingly, a permeable landscape—such as one where humans have constructed wildlife overpasses—is one that allows animals to pass and spread through unimpeded. Permeable’s relative, the verb permeate (“to spread or diffuse through”) is another commonly used meare descendent, but other relations haven’t managed to permeate the language quite so widely, such as meatus (“a natural body passage”), congé (“a formal permission to depart”), and irremeable (“offering no possibility of return”)._
