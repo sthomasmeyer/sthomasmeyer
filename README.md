@@ -1,12 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-05 19:12:06 UTC_
+_Updated: 2026-12-06 19:13:31 UTC_
 
-### MESSENGER's First Day
+### Parker: Sounds of the Solar Wind
 
-![MESSENGER's First Day](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip)
+[![Parker: Sounds of the Solar Wind](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip)](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)
 
-One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet.   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude meridian. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter's pioneering exploration of the rocky terrestrial world.
+▶️ _[Watch today's Astronomy Video on NASA Science](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)_
+
+What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound. The disarming audio track of the featured video recounts several of these reverberations, including spooky-sounding plasma oscillations (heard first), hurricane-sounding whistler mode waves (heard next), and hard-to-describe dispersive chirping waves (heard last). Also impressive is the video's time-lapse visual track which shows Parker's view to the side of its sun shield, and where the planets Earth, Jupiter, Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic rays impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences.
 
 
 ---
@@ -15,36 +17,36 @@ One solar day on a planet is the length of time from noon to noon. A solar day l
 
 ### Dictionary.com
 
-**tristful** _adjective_ • /[trist-fuhl]/
+**assay** _verb_ • /[a-say]/
 
-full of sadness; sorrowful
+to examine or analyze
 
-Looking for a poetic way to express sadness? Try tristful on for size. This adjective meaning "sorrowful" dates back to the late 15th century and combines trist, an old word meaning "sad," with the suffix -ful, meaning "full of." Who knew there was such an elegant word for feeling blue?
+Before buying a gold ring, a jeweler might assay the metal to determine its purity. Assay means "to examine or analyze something," often to assess its quality or composition. Assay is related to the similar-sounding essay, with both tracing back to an Old French term meaning "trial." Whether you're analyzing an object or an idea, assay is all about taking a closer look.
 
-> _A tristful quiet settled over the family as they packed up their childhood home._
+> _Scientists will assay the soil samples to test for harmful pollutants._
 
 ### Britannica
 
-**scaffold** _noun_ • /SKAF-uhld/
+**herculean** _adjective_ • //ˌhɜːr.kjəˈliː.ən//
 
-A temporary or movable platform or structure on which workers stand when building, painting, or repairing a high structure.
+Requiring the great strength of a Hercules; of extraordinary size, power, or difficulty.
 
-> _The painters climbed the metal scaffold to reach the top tier of the cathedral's exterior wall._
+> _Climbing the sheer vertical face of the mountain required a herculean effort from the exhausted expedition team._
 
-_Similar: staging, platform, gantry_
+_Similar: arduous, colossal, formidable_  •  _Opposite: effortless, easy, slight_
 
-> _"I saw him on the scaffold, he was pale and trembling, but he walked with a steady step."_
+> _"Thus he spoke, and with his herculean hands he seized the huge rock and hurled it across the plain."_
 >
-> — **Charles Dickens**, A Tale of Two Cities (1859)
+> — **Homer**, The Iliad (c. 750 BC)
 
 ### Merriam-Webster
 
-**permeable** _adjective_ • /PER-mee-uh-bul/
+**aficionado** _noun_ • /uh-fish-ee-uh-NAH-doh/
 
-Allowing liquids or gases to pass through
+A knowledgeable and devoted fan
 
-> _The new permeable pavement helped reduce flooding in our neighborhood._
+> _Mickey’s brother, a jazz aficionado, was a regular at the downtown clubs and often bought new records on the day they were released._
 
-> “When rain hits an asphalt driveway or concrete patio, it has nowhere to go. Removing or reducing the size of an impermeable surface and replacing it with something permeable like gravel, larger rocks or a garden bed will help slow and soak up water.” — Lauren Fenton, The New York Times, 10 Oct. 2026
+> “I’m a music fan—a deep music aficionado from day one. I grew up in a home where my dad would play records on Sunday mornings really loud.” — Susannah Felts, quoted in The Tennessean (Nashville, Tennessee), 11 Oct. 2026
 
-_“Our landscapes are ... becoming less permeable to wildlife at the precise moment animals need to move most,” writes Ben Goldfarb in his book Crossings: How Road Ecology is Shaping the Future of Our Planet. He’s describing the effects of highway infrastructure and at the same time clearly demonstrating the meaning of permeable, a word that traces back to a combination of the prefix per-, meaning “through,” and the Latin verb meare, meaning “to go” or “to pass.” Accordingly, a permeable landscape—such as one where humans have constructed wildlife overpasses—is one that allows animals to pass and spread through unimpeded. Permeable’s relative, the verb permeate (“to spread or diffuse through”) is another commonly used meare descendent, but other relations haven’t managed to permeate the language quite so widely, such as meatus (“a natural body passage”), congé (“a formal permission to depart”), and irremeable (“offering no possibility of return”)._
+_Before there were nerds, geeks, fanboys, or fangirls, there were aficionados. But not long before, relatively speaking. English borrowed aficionado in the early 1800s directly from Spanish. The Spanish aficionado in turn comes from the verb aficionar, meaning “to inspire affection.” While nerd, geek, and the rest can sometimes imply that the devotee in question is overdoing their ardor, aficionado (which traces further back to the same Latin ancestor that gave us the English word affection) is a more neutral descriptor for someone with an abiding and thoughtful devotion to an interest or activity._
