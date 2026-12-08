@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-08 00:27:16 UTC_
+_Updated: 2026-12-08 22:18:46 UTC_
 
-### Deep Andromeda
+### Carina Nebula Complex from Roman Space Telescope
 
-![Deep Andromeda](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip)
+![Carina Nebula Complex from Roman Space Telescope](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=45680&h=28406&fit=clip)
 
-What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy. Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda.
+How do stars form and die? To help answer this question, NASA's new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near young stars. Roman's image captures a wide field that includes Carina's Cosmic Cliffs of star formation on the lower right of the central bubble, imaged in 2022 by the James Webb Space Telescope. This mostly infrared picture has been mapped to different visible colors, including the blue-colored circular arcs of gas visible on the upper left. Generally, Roman will frequently return to its wide fields to allow the exploration of the variability of our universe, being projected to reveal evidence of thousands of extrasolar planets and discover multitudes of universe-calibrating supernovas.
 
 
 ---
@@ -15,36 +15,38 @@ What are those clouds surrounding the Andromeda galaxy? This galaxy is often ima
 
 ### Dictionary.com
 
-**natheless** _adverb_ • /[nayth-lis]/
+**ocher** _noun_ • /[oh-ker]/
 
-nevertheless
+a color ranging from pale yellow to reddish yellow
 
-Natheless may look unfamiliar, but its meaning is one you might already know: "nevertheless." The adverb dates back to Old English and combines na, meaning "not," with the less, giving it the sense of "none the less." Though rarely heard today, natheless can add a touch of poetic flair to your vocabulary.
+From pottery and paint to home decor, ocher adds a touch of warmth wherever it appears. This color, which ranges from pale yellow to reddish yellow, takes its name from a natural earth pigment containing iron oxide. Ocher has been used for thousands of years, making it one of the oldest colors in human art.
 
-> _Dark clouds covered the sky; natheless, the players continued the soccer game._
+> _The artist painted the autumn leaves using warm shades of ocher and deep brown._
 
 ### Britannica
 
-**reconcile** _verb_ • //ˈrɛkənˌsaɪl//
+**emote** _verb_
 
-To find a way to make two seemingly incompatible ideas, facts, or claims consistent or harmonious with one another.
+To portray emotion in a theatrical, exaggerated, or overly demonstrative manner.
 
-> _She struggled to reconcile her demanding career ambitions with her desire for a quiet family life._
+> _Even in subtle dramatic scenes, the young actor found it difficult not to over-emote._
 
-_Similar: harmonize, resolve, accommodate_  •  _Opposite: alienate, clash, contradict_
+_Similar: melodramatize, overact, grandstand_
 
-> _"It is much more important to reconcile the differences between the minds of men than to look for the superficial differences in their outward appearance."_
+> _"If you are a performer, you have to emote. But if you are a great performer, you know exactly when to pull back."_
 >
-> — **Mahatma Gandhi**, Autobiography (1927)
+> — **Eleonora Duse**, Autobiography of a Stage Life (1923)
 
 ### Merriam-Webster
 
-**debonair** _adjective_ • /deb-uh-NAIR/
+**vis-à-vis** _preposition_ • /VEEZ-uh-VEE/
 
-Fashionable, attractive, and confident
+In relation to
 
-> _Now a professional dancer himself, Raul remembers idolizing Gene Kelly, Gregory Hines, and other debonair performers as a child._
+> _The candidate was asked where they stood vis-à-vis plans to develop the old warehouse district into a commercial center._
+>
+> _Interactions between people felt more authentic on the new app vis-à-vis other social media platforms._
 
-> "With his debonair charm and effortless wit, Cary Grant became one of Hollywood's most beloved leading men. Films like North by Northwest, His Girl Friday, and To Catch a Thief cemented his reputation as the ultimate gentleman." — Alfredo Federico Robelo, Den of Geek, 30 June 2026
+> “For one thing, the game takes place on artificial turf at Mercedes Benz Stadium, which might be deemed an unnecessary risk vis-à-vis Nix’s recovery.” —  Creg Stephenson, AL.com, 11 Aug. 2026
 
-_Calling someone debonair is another way of saying they've got a certain je ne sais quoi, or to be more specific (and complete the rhyme): savoir faire. Ooh la la! If this all sounds ultra chic to you, you're not alone. French has a certain cachet, a fanciness and prestige owing in part to its deep etymological, historical, and political connections with English. This extends to many French words that English has borrowed outright or adapted, including debonair. In Anglo-French, someone who was genteel and thought to be well-brought-up was described as deboneire—literally "of good family or nature" (from the three-word phrase de bon aire). When the word was borrowed into English in the 13th century, it basically meant "courteous," but today's debonair incorporates suaveness, nonchalance, and maybe even a soupçon of esprit (carefree sophistication with a dash of wit)._
+_Vis-à-vis comes from French, where it means literally “face-to-face.” In English it was first used to refer to a little horse-drawn carriage in which two people sat opposite each other—in other words, face-to-face. From there it acquired various other meanings, such as “date” and “dancing partner.” Today it no longer refers to actual physical faces and bodies, but its modern meanings as a preposition (“in relation to,” “as compared with”) come from the fact that things that are face-to-face can easily be compared or contrasted. So, for example, a greyhound is very tall vis-à-vis a Scottie, and one currency may be stronger vis-à-vis another._
