@@ -1,14 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-06 19:13:31 UTC_
+_Updated: 2026-12-08 00:27:16 UTC_
 
-### Parker: Sounds of the Solar Wind
+### Deep Andromeda
 
-[![Parker: Sounds of the Solar Wind](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip)](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)
+![Deep Andromeda](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip)
 
-▶️ _[Watch today's Astronomy Video on NASA Science](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)_
-
-What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound. The disarming audio track of the featured video recounts several of these reverberations, including spooky-sounding plasma oscillations (heard first), hurricane-sounding whistler mode waves (heard next), and hard-to-describe dispersive chirping waves (heard last). Also impressive is the video's time-lapse visual track which shows Parker's view to the side of its sun shield, and where the planets Earth, Jupiter, Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic rays impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences.
+What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy. Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda.
 
 
 ---
@@ -17,36 +15,36 @@ What does the solar wind sound like? A wind of fast moving particles blows out f
 
 ### Dictionary.com
 
-**assay** _verb_ • /[a-say]/
+**natheless** _adverb_ • /[nayth-lis]/
 
-to examine or analyze
+nevertheless
 
-Before buying a gold ring, a jeweler might assay the metal to determine its purity. Assay means "to examine or analyze something," often to assess its quality or composition. Assay is related to the similar-sounding essay, with both tracing back to an Old French term meaning "trial." Whether you're analyzing an object or an idea, assay is all about taking a closer look.
+Natheless may look unfamiliar, but its meaning is one you might already know: "nevertheless." The adverb dates back to Old English and combines na, meaning "not," with the less, giving it the sense of "none the less." Though rarely heard today, natheless can add a touch of poetic flair to your vocabulary.
 
-> _Scientists will assay the soil samples to test for harmful pollutants._
+> _Dark clouds covered the sky; natheless, the players continued the soccer game._
 
 ### Britannica
 
-**herculean** _adjective_ • //ˌhɜːr.kjəˈliː.ən//
+**reconcile** _verb_ • //ˈrɛkənˌsaɪl//
 
-Requiring the great strength of a Hercules; of extraordinary size, power, or difficulty.
+To find a way to make two seemingly incompatible ideas, facts, or claims consistent or harmonious with one another.
 
-> _Climbing the sheer vertical face of the mountain required a herculean effort from the exhausted expedition team._
+> _She struggled to reconcile her demanding career ambitions with her desire for a quiet family life._
 
-_Similar: arduous, colossal, formidable_  •  _Opposite: effortless, easy, slight_
+_Similar: harmonize, resolve, accommodate_  •  _Opposite: alienate, clash, contradict_
 
-> _"Thus he spoke, and with his herculean hands he seized the huge rock and hurled it across the plain."_
+> _"It is much more important to reconcile the differences between the minds of men than to look for the superficial differences in their outward appearance."_
 >
-> — **Homer**, The Iliad (c. 750 BC)
+> — **Mahatma Gandhi**, Autobiography (1927)
 
 ### Merriam-Webster
 
-**aficionado** _noun_ • /uh-fish-ee-uh-NAH-doh/
+**debonair** _adjective_ • /deb-uh-NAIR/
 
-A knowledgeable and devoted fan
+Fashionable, attractive, and confident
 
-> _Mickey’s brother, a jazz aficionado, was a regular at the downtown clubs and often bought new records on the day they were released._
+> _Now a professional dancer himself, Raul remembers idolizing Gene Kelly, Gregory Hines, and other debonair performers as a child._
 
-> “I’m a music fan—a deep music aficionado from day one. I grew up in a home where my dad would play records on Sunday mornings really loud.” — Susannah Felts, quoted in The Tennessean (Nashville, Tennessee), 11 Oct. 2026
+> "With his debonair charm and effortless wit, Cary Grant became one of Hollywood's most beloved leading men. Films like North by Northwest, His Girl Friday, and To Catch a Thief cemented his reputation as the ultimate gentleman." — Alfredo Federico Robelo, Den of Geek, 30 June 2026
 
-_Before there were nerds, geeks, fanboys, or fangirls, there were aficionados. But not long before, relatively speaking. English borrowed aficionado in the early 1800s directly from Spanish. The Spanish aficionado in turn comes from the verb aficionar, meaning “to inspire affection.” While nerd, geek, and the rest can sometimes imply that the devotee in question is overdoing their ardor, aficionado (which traces further back to the same Latin ancestor that gave us the English word affection) is a more neutral descriptor for someone with an abiding and thoughtful devotion to an interest or activity._
+_Calling someone debonair is another way of saying they've got a certain je ne sais quoi, or to be more specific (and complete the rhyme): savoir faire. Ooh la la! If this all sounds ultra chic to you, you're not alone. French has a certain cachet, a fanciness and prestige owing in part to its deep etymological, historical, and political connections with English. This extends to many French words that English has borrowed outright or adapted, including debonair. In Anglo-French, someone who was genteel and thought to be well-brought-up was described as deboneire—literally "of good family or nature" (from the three-word phrase de bon aire). When the word was borrowed into English in the 13th century, it basically meant "courteous," but today's debonair incorporates suaveness, nonchalance, and maybe even a soupçon of esprit (carefree sophistication with a dash of wit)._
