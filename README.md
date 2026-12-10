@@ -1,12 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-08 22:18:46 UTC_
+_Updated: 2026-12-10 01:25:34 UTC_
 
-### Carina Nebula Complex from Roman Space Telescope
+### Gaia Discovers Thousands of Potential Exoplanets
 
-![Carina Nebula Complex from Roman Space Telescope](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=45680&h=28406&fit=clip)
+[![Gaia Discovers Thousands of Potential Exoplanets](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=4096&h=2048&fit=clip)](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/)
 
-How do stars form and die? To help answer this question, NASA's new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near young stars. Roman's image captures a wide field that includes Carina's Cosmic Cliffs of star formation on the lower right of the central bubble, imaged in 2022 by the James Webb Space Telescope. This mostly infrared picture has been mapped to different visible colors, including the blue-colored circular arcs of gas visible on the upper left. Generally, Roman will frequently return to its wide fields to allow the exploration of the variability of our universe, being projected to reveal evidence of thousands of extrasolar planets and discover multitudes of universe-calibrating supernovas.
+▶️ _[Watch today's Astronomy Video on NASA Science](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/)_
+
+Has someone strung up holiday lights across the Milky Way? Today’s video depicts 963 twinkling lights, each associated with a potential exoplanet found by ESA’s Gaia mission using the transit method. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its light. The video is sped up to include 5.5 years of the mission. Over that time, Gaia revealed 9,600 potential planets throughout the Milky Way and the Magellanic Clouds. The majority were discovered with the astrometry method: the wobble of a star as it travels due to the gravitational pull of its planet(s). Only 6,500 exoplanets have been discovered using all detection methods since the first exoplanet discovery in 1992. With more and more exoplanet discoveries — from missions like TESS and Roman to backyard telescopes and enthusiastic citizen scientists — we are understanding more about how our Solar System fits in and why Earth is currently the only known planet to host life.
 
 
 ---
@@ -15,38 +17,38 @@ How do stars form and die? To help answer this question, NASA's new Nancy Grace 
 
 ### Dictionary.com
 
-**ocher** _noun_ • /[oh-ker]/
+**alate** _adjective_ • /[ay-layt]/
 
-a color ranging from pale yellow to reddish yellow
+having wings; winged
 
-From pottery and paint to home decor, ocher adds a touch of warmth wherever it appears. This color, which ranges from pale yellow to reddish yellow, takes its name from a natural earth pigment containing iron oxide. Ocher has been used for thousands of years, making it one of the oldest colors in human art.
+A moth flutters around a porch light, a butterfly drifts through a garden, and a dragonfly zips across a pond. They're all alate insects, meaning "winged." Although the word is generally used to describe bugs that can fly, it also applies to plants with winglike features, like the familiar "helicopter seeds" that spin down from maple trees. Alate covers a lot of ground!
 
-> _The artist painted the autumn leaves using warm shades of ocher and deep brown._
+> _During spring, alate termites emerge from underground nests._
 
 ### Britannica
 
-**emote** _verb_
+**pitch-black** _adjective_ • //ˈpɪtʃ.blæk//
 
-To portray emotion in a theatrical, exaggerated, or overly demonstrative manner.
+Completely dark; entirely devoid of light.
 
-> _Even in subtle dramatic scenes, the young actor found it difficult not to over-emote._
+> _She fumbled along the corridor wall, the hallway having grown pitch-black after the storm knocked out the power._
 
-_Similar: melodramatize, overact, grandstand_
+_Similar: inky, jet-black, dark_  •  _Opposite: bright, illuminated, radiant_
 
-> _"If you are a performer, you have to emote. But if you are a great performer, you know exactly when to pull back."_
+> _"The night was pitch-black and the wind began to howl through the rigging as the ship drifted further from the harbor."_
 >
-> — **Eleonora Duse**, Autobiography of a Stage Life (1923)
+> — **Herman Melville**, Moby-Dick (1851)
 
 ### Merriam-Webster
 
-**vis-à-vis** _preposition_ • /VEEZ-uh-VEE/
+**orotund** _adjective_ • /OR-uh-tund/
 
-In relation to
+Full, strong, and clear in sound
 
-> _The candidate was asked where they stood vis-à-vis plans to develop the old warehouse district into a commercial center._
+> _As a child, she loved listening to her grandfather’s rich, orotund baritone as he told stories of his childhood growing up overseas._
 >
-> _Interactions between people felt more authentic on the new app vis-à-vis other social media platforms._
+> _Every year the mayor gives a version of the same overblown, orotund speech, full of fancy promises they never seem to keep._
 
-> “For one thing, the game takes place on artificial turf at Mercedes Benz Stadium, which might be deemed an unnecessary risk vis-à-vis Nix’s recovery.” —  Creg Stephenson, AL.com, 11 Aug. 2026
+> "... the idea that the world stops moving as soon as we make our exit is revealed as a misinterpretation: the raven still caws, the cow still grazes, the weeds still grow and the frog still croaks its orotund melodies." — Ben Waldman, The Winnipeg (Manitoba) Free Press, 17 Jan. 2026
 
-_Vis-à-vis comes from French, where it means literally “face-to-face.” In English it was first used to refer to a little horse-drawn carriage in which two people sat opposite each other—in other words, face-to-face. From there it acquired various other meanings, such as “date” and “dancing partner.” Today it no longer refers to actual physical faces and bodies, but its modern meanings as a preposition (“in relation to,” “as compared with”) come from the fact that things that are face-to-face can easily be compared or contrasted. So, for example, a greyhound is very tall vis-à-vis a Scottie, and one currency may be stronger vis-à-vis another._
+_An experiment: first breathe in deeply, then try to sing the strongest, lowest note that you can, at the utmost floor of your register. Now, what vowel did you sing for your one-syllable song? We'll bet you it was o. Why? Shaping one's mouth into an o-shape is pretty much a surefire way to produce an orotund or resonant sound, that is, one that is full, strong, and loud. Try the same exercise with a long e sound, as in sleep, and see (or hear) what we mean. Orotund comes from the Latin phrase ore rotundo, literally meaning "with round mouth." It was adopted into English in the late 18th century to describe the strength of one's vocal delivery but has since picked up an additional sense of "pompous" or "bombastic" to describe inflated speech that may be full of sound and fury, yet signifies nothing._
