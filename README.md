@@ -1,14 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-10 01:25:34 UTC_
+_Updated: 2026-12-11 04:18:57 UTC_
 
-### Gaia Discovers Thousands of Potential Exoplanets
+### Toward the Galactic Center with Roman
 
-[![Gaia Discovers Thousands of Potential Exoplanets](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=4096&h=2048&fit=clip)](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/)
+![Toward the Galactic Center with Roman](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg)
 
-▶️ _[Watch today's Astronomy Video on NASA Science](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/)_
-
-Has someone strung up holiday lights across the Milky Way? Today’s video depicts 963 twinkling lights, each associated with a potential exoplanet found by ESA’s Gaia mission using the transit method. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its light. The video is sped up to include 5.5 years of the mission. Over that time, Gaia revealed 9,600 potential planets throughout the Milky Way and the Magellanic Clouds. The majority were discovered with the astrometry method: the wobble of a star as it travels due to the gravitational pull of its planet(s). Only 6,500 exoplanets have been discovered using all detection methods since the first exoplanet discovery in 1992. With more and more exoplanet discoveries — from missions like TESS and Roman to backyard telescopes and enthusiastic citizen scientists — we are understanding more about how our Solar System fits in and why Earth is currently the only known planet to host life.
+There are 300 million stars in the full resolution version of this image from the Galactic Center. It is one of the first seven images from NASA's Roman Space Telescope released this week. After its launch in August 30, 2026, Roman completed its three-month journey to L2, an Earth-Sun Lagrange point. The first images, obtained during its commissioning phase, showcase its remarkable capabilities. For example, Roman will search for exoplanets in two main ways. One is studying how detected stellar light is affected by a planet transiting in front of the star. Another is using a foreground star as a lens to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most crowded stellar field in the sky. One of Roman's programs is to repeatedly image this field, where it is expected to discover around 100 thousand new worlds.
 
 
 ---
@@ -17,38 +15,38 @@ Has someone strung up holiday lights across the Milky Way? Today’s video depic
 
 ### Dictionary.com
 
-**alate** _adjective_ • /[ay-layt]/
+**Pecksniffian** _adjective_ • /[pek-snif-ee-uhn]/
 
-having wings; winged
+pretending to be benevolent or to have high moral principles
 
-A moth flutters around a porch light, a butterfly drifts through a garden, and a dragonfly zips across a pond. They're all alate insects, meaning "winged." Although the word is generally used to describe bugs that can fly, it also applies to plants with winglike features, like the familiar "helicopter seeds" that spin down from maple trees. Alate covers a lot of ground!
+Someone who constantly talks about doing the right thing but doesn't practice what they preach might be described as Pecksniffian. It's named after Seth Pecksniff, a hypocritical character in Charles Dickens's 1844 novel Martin Chuzzlewit. Today, hypocritical is a more familiar word for describing this kind of behavior. But if you're looking to add some Dickensian flair to your vocabulary, Pecksniffian is a great choice!
 
-> _During spring, alate termites emerge from underground nests._
+> _His Pecksniffian speeches about charity fooled no one after his corruption was exposed._
 
 ### Britannica
 
-**pitch-black** _adjective_ • //ˈpɪtʃ.blæk//
+**torso** _noun_ • /\ ˈtȯr-sō \/
 
-Completely dark; entirely devoid of light.
+The main part of the human body, excluding the head, arms, and legs.
 
-> _She fumbled along the corridor wall, the hallway having grown pitch-black after the storm knocked out the power._
+> _The intense core workout left his torso aching with a rewarding fatigue._
 
-_Similar: inky, jet-black, dark_  •  _Opposite: bright, illuminated, radiant_
+_Similar: trunk, body, chest_
 
-> _"The night was pitch-black and the wind began to howl through the rigging as the ship drifted further from the harbor."_
+> _"A figure of modest height, thick-set, with a powerful neck and torso, his head thrust forward with an air of menace."_
 >
-> — **Herman Melville**, Moby-Dick (1851)
+> — **John Buchan**, The Thirty-Nine Steps (1915)
 
 ### Merriam-Webster
 
-**orotund** _adjective_ • /OR-uh-tund/
+**beguile** _verb_ • /bih-GHYLE/
 
-Full, strong, and clear in sound
+To attract or interest someone
 
-> _As a child, she loved listening to her grandfather’s rich, orotund baritone as he told stories of his childhood growing up overseas._
+> _He beguiled the audience with his smooth and seductive voice._
 >
-> _Every year the mayor gives a version of the same overblown, orotund speech, full of fancy promises they never seem to keep._
+> _She was cunning enough to beguile her classmates into doing the work for her._
 
-> "... the idea that the world stops moving as soon as we make our exit is revealed as a misinterpretation: the raven still caws, the cow still grazes, the weeds still grow and the frog still croaks its orotund melodies." — Ben Waldman, The Winnipeg (Manitoba) Free Press, 17 Jan. 2026
+> “... Nené invites him up and beguiles him with stories about Madrid’s cabaret life and its performers ...” — Marcela Valdes, The New York Times, 1 Nov. 2026
 
-_An experiment: first breathe in deeply, then try to sing the strongest, lowest note that you can, at the utmost floor of your register. Now, what vowel did you sing for your one-syllable song? We'll bet you it was o. Why? Shaping one's mouth into an o-shape is pretty much a surefire way to produce an orotund or resonant sound, that is, one that is full, strong, and loud. Try the same exercise with a long e sound, as in sleep, and see (or hear) what we mean. Orotund comes from the Latin phrase ore rotundo, literally meaning "with round mouth." It was adopted into English in the late 18th century to describe the strength of one's vocal delivery but has since picked up an additional sense of "pompous" or "bombastic" to describe inflated speech that may be full of sound and fury, yet signifies nothing._
+_A number of English words have traveled a rather curious path from meanings related to deception or trickery to something less unwelcome. A prime example is beguile, which first appeared in English around the 13th century with the meaning “to lead or draw by deception.” For the next several centuries, most of the senses of the verb had to do, in one manner or another, with deceiving. Around the time of Shakespeare, however, a more appealing sense charmed its way into the English language and hasn’t left since: “to attract or interest someone,” or in other words, “to charm.” Nowadays, you’re just as likely to hear beguile applied to someone who woos an audience with charisma, as to a wily trickster who hoodwinks others to get their way._
