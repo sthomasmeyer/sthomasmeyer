@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-11 04:18:57 UTC_
+_Updated: 2026-12-12 04:05:24 UTC_
 
-### Toward the Galactic Center with Roman
+### Galaxies in the Furnace
 
-![Toward the Galactic Center with Roman](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg)
+![Galaxies in the Furnace](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg)
 
-There are 300 million stars in the full resolution version of this image from the Galactic Center. It is one of the first seven images from NASA's Roman Space Telescope released this week. After its launch in August 30, 2026, Roman completed its three-month journey to L2, an Earth-Sun Lagrange point. The first images, obtained during its commissioning phase, showcase its remarkable capabilities. For example, Roman will search for exoplanets in two main ways. One is studying how detected stellar light is affected by a planet transiting in front of the star. Another is using a foreground star as a lens to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most crowded stellar field in the sky. One of Roman's programs is to repeatedly image this field, where it is expected to discover around 100 thousand new worlds.
+An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax, the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy's center, and producing far flung star streams in loops and shells. Light from their close encounter would have reached Earth some 100 million years ago. In the sharp Roman image, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. Complex dust lanes visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the Fornax galaxy cluster, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission extending well beyond this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman's characteristic 12 spike diffraction pattern.
 
 
 ---
@@ -15,38 +15,36 @@ There are 300 million stars in the full resolution version of this image from th
 
 ### Dictionary.com
 
-**Pecksniffian** _adjective_ • /[pek-snif-ee-uhn]/
+**cold brew** _noun_ • /[kohld broo]/
 
-pretending to be benevolent or to have high moral principles
+a cold coffee drink made by steeping the grounds in water for several hours
 
-Someone who constantly talks about doing the right thing but doesn't practice what they preach might be described as Pecksniffian. It's named after Seth Pecksniff, a hypocritical character in Charles Dickens's 1844 novel Martin Chuzzlewit. Today, hypocritical is a more familiar word for describing this kind of behavior. But if you're looking to add some Dickensian flair to your vocabulary, Pecksniffian is a great choice!
+Think cold brew and iced coffee are the same? Despite their similar appearances, these coffee drinks take different brewing paths. Unlike iced coffee, which is usually brewed hot and then cooled, cold brew is made by steeping coffee grounds in cold or room-temperature water for several hours, sometimes even an entire day! When it comes to cold brew, patience is part of the recipe.
 
-> _His Pecksniffian speeches about charity fooled no one after his corruption was exposed._
+> _On summer mornings, I prefer a refreshing glass of cold brew rather than hot coffee._
 
 ### Britannica
 
-**torso** _noun_ • /\ ˈtȯr-sō \/
+**pallid** _adjective_ • //ˈpælɪd//
 
-The main part of the human body, excluding the head, arms, and legs.
+Very pale in complexion, typically as a result of poor health, illness, or fear.
 
-> _The intense core workout left his torso aching with a rewarding fatigue._
+> _After weeks of being confined to his sickroom, his skin took on a decidedly pallid hue._
 
-_Similar: trunk, body, chest_
+_Similar: wan, pasty, ashen_  •  _Opposite: ruddy, florid, flush_
 
-> _"A figure of modest height, thick-set, with a powerful neck and torso, his head thrust forward with an air of menace."_
+> _"A tall man, with a pallid face and dark, piercing eyes, stood silently in the doorway."_
 >
-> — **John Buchan**, The Thirty-Nine Steps (1915)
+> — **Arthur Conan Doyle**, The Hound of the Baskervilles (1902)
 
 ### Merriam-Webster
 
-**beguile** _verb_ • /bih-GHYLE/
+**sophistry** _noun_ • /SAH-fuh-stree/
 
-To attract or interest someone
+Subtly deceptive reasoning or argumentation
 
-> _He beguiled the audience with his smooth and seductive voice._
->
-> _She was cunning enough to beguile her classmates into doing the work for her._
+> _The professor challenged the student’s arguments, insisting they were based on sophistry and could be easily disproven._
 
-> “... Nené invites him up and beguiles him with stories about Madrid’s cabaret life and its performers ...” — Marcela Valdes, The New York Times, 1 Nov. 2026
+> “If we lose the stamina for real conversation, if we … accept language as a flat surface, then not only do we grant politicians and other advertisers the right to say anything (I think we’re already here, at this extreme form of sophistry where even words underpinned by actions can be taken as somehow not literal), but we risk a slower and total form of alienation. Imperfect though it is, language is our connective tissue.” — Matt Greene, Literary Hub, 2 Dec. 2025
 
-_A number of English words have traveled a rather curious path from meanings related to deception or trickery to something less unwelcome. A prime example is beguile, which first appeared in English around the 13th century with the meaning “to lead or draw by deception.” For the next several centuries, most of the senses of the verb had to do, in one manner or another, with deceiving. Around the time of Shakespeare, however, a more appealing sense charmed its way into the English language and hasn’t left since: “to attract or interest someone,” or in other words, “to charm.” Nowadays, you’re just as likely to hear beguile applied to someone who woos an audience with charisma, as to a wily trickster who hoodwinks others to get their way._
+_The original Sophists were ancient Greek teachers of rhetoric and philosophy prominent in the 5th and 4th centuries B.C.E. In their heyday, these philosophers were considered skillful in their reasoning, but later philosophers (particularly Plato) described them as sham philosophers, out for money and willing to say anything to win an argument. Thus sophist (which comes from Greek sophistēs, meaning “wise man” or “expert”) earned a negative connotation as “a captious or fallacious reasoner.” Sophistry is reasoning that seems plausible on a superficial level but is actually unsound, or reasoning that is used to deceive._
