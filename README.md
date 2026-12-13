@@ -1,12 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-12 04:05:24 UTC_
+_Updated: 2026-12-13 02:46:13 UTC_
 
-### Galaxies in the Furnace
+### Phaethon's Brood
 
-![Galaxies in the Furnace](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg)
+![Phaethon's Brood](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg)
 
-An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax, the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy's center, and producing far flung star streams in loops and shells. Light from their close encounter would have reached Earth some 100 million years ago. In the sharp Roman image, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. Complex dust lanes visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the Fornax galaxy cluster, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission extending well beyond this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman's characteristic 12 spike diffraction pattern.
+Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower. Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked, its perihelion or closest approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid's rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower's very active peak on 2017 December 13. That was just three days before 3200 Phaethon's historic close approach to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn't expected until 2093.
+
+Watch: Geminid Meteor Shower
 
 
 ---
@@ -15,36 +17,36 @@ An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 li
 
 ### Dictionary.com
 
-**cold brew** _noun_ • /[kohld broo]/
+**ardor** _noun_ • /[ahr-der]/
 
-a cold coffee drink made by steeping the grounds in water for several hours
+great warmth of feeling; fervor; passion
 
-Think cold brew and iced coffee are the same? Despite their similar appearances, these coffee drinks take different brewing paths. Unlike iced coffee, which is usually brewed hot and then cooled, cold brew is made by steeping coffee grounds in cold or room-temperature water for several hours, sometimes even an entire day! When it comes to cold brew, patience is part of the recipe.
+If you've ever gotten so caught up in something you love that you lost track of time, that's ardor at work. This word for passion comes from a Latin term meaning "to burn," reflecting the intensity of what it describes. Whether you're pursuing a hobby or a personal goal, ardor can fuel the fire.
 
-> _On summer mornings, I prefer a refreshing glass of cold brew rather than hot coffee._
+> _The young musician played the violin with deep ardor, captivating the entire audience._
 
 ### Britannica
 
-**pallid** _adjective_ • //ˈpælɪd//
+**outlet** _noun_ • //ˈaʊtˌlɛt//
 
-Very pale in complexion, typically as a result of poor health, illness, or fear.
+Something that people use to express their emotions, creative energies, or talents.
 
-> _After weeks of being confined to his sickroom, his skin took on a decidedly pallid hue._
+> _Painting became her primary outlet for processing the grief of the past year._
 
-_Similar: wan, pasty, ashen_  •  _Opposite: ruddy, florid, flush_
+_Similar: release, vent, channel_
 
-> _"A tall man, with a pallid face and dark, piercing eyes, stood silently in the doorway."_
+> _"Artistic growth cannot happen in a vacuum; it requires a living, breathing outlet through which the soul might make itself known to the world."_
 >
-> — **Arthur Conan Doyle**, The Hound of the Baskervilles (1902)
+> — **Oscar Wilde**, The Critic as Artist (1891)
 
 ### Merriam-Webster
 
-**sophistry** _noun_ • /SAH-fuh-stree/
+**labile** _adjective_ • /LAY-byle/
 
-Subtly deceptive reasoning or argumentation
+Readily open to change
 
-> _The professor challenged the student’s arguments, insisting they were based on sophistry and could be easily disproven._
+> _He's known for being somewhat labile, his moods seeming to change with the wind._
 
-> “If we lose the stamina for real conversation, if we … accept language as a flat surface, then not only do we grant politicians and other advertisers the right to say anything (I think we’re already here, at this extreme form of sophistry where even words underpinned by actions can be taken as somehow not literal), but we risk a slower and total form of alienation. Imperfect though it is, language is our connective tissue.” — Matt Greene, Literary Hub, 2 Dec. 2025
+> "The astonishing Laanstra-Corn does not play Hedvig purely as an innocent; there's something ... dangerous and emotionally labile in her shocked face ..." — Helen Shaw, The New Yorker, 18 Sept. 2025
 
-_The original Sophists were ancient Greek teachers of rhetoric and philosophy prominent in the 5th and 4th centuries B.C.E. In their heyday, these philosophers were considered skillful in their reasoning, but later philosophers (particularly Plato) described them as sham philosophers, out for money and willing to say anything to win an argument. Thus sophist (which comes from Greek sophistēs, meaning “wise man” or “expert”) earned a negative connotation as “a captious or fallacious reasoner.” Sophistry is reasoning that seems plausible on a superficial level but is actually unsound, or reasoning that is used to deceive._
+_We are confident that you won't slip up or err in learning today's word, despite its etymology. Labile was borrowed into English from French and can be traced back (by way of Middle French labile, meaning "prone to err") to the Latin verb labi, meaning "to slip or fall." Indeed, the first sense of labile in English was "prone to slip, err, or lapse," but that use is now obsolete. Other labi descendants in English include collapse, elapse, and prolapse, as well as lapse itself._
