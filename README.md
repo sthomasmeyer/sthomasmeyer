@@ -1,14 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-13 02:46:13 UTC_
+_Updated: 2026-12-14 02:24:52 UTC_
 
-### Phaethon's Brood
+### Geminid Meteors over MAGIC Telescopes
 
-![Phaethon's Brood](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg)
+![Geminid Meteors over MAGIC Telescopes](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg)
 
-Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower. Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked, its perihelion or closest approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid's rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower's very active peak on 2017 December 13. That was just three days before 3200 Phaethon's historic close approach to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn't expected until 2093.
-
-Watch: Geminid Meteor Shower
+What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year's remarkably active Geminid meteor shower. This week, this year's Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streaks can be traced back to the shower's sky radiant in the constellation Gemini. Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely, traveling at the speed of light, cosmic gamma rays impacting Earth's atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST-1 and MAGIC telescopes, Earth-based gamma-ray observatories on the Canary Island of La Palma, Spain.
 
 
 ---
@@ -17,36 +15,38 @@ Watch: Geminid Meteor Shower
 
 ### Dictionary.com
 
-**ardor** _noun_ • /[ahr-der]/
+**margaritaceous** _adjective_ • /[mahr-ger-i-tay-shuhs]/
 
-great warmth of feeling; fervor; passion
+resembling mother-of-pearl; pearly
 
-If you've ever gotten so caught up in something you love that you lost track of time, that's ardor at work. This word for passion comes from a Latin term meaning "to burn," reflecting the intensity of what it describes. Whether you're pursuing a hobby or a personal goal, ardor can fuel the fire.
+Mother-of-pearl is known for its shimmering, iridescent appearance, and there's a word for things that resemble it: margaritaceous. The word comes from margarita, the Latin word for "pearl," combined with the suffix -aceous, meaning "resembling." Whether it's an oyster shell or the wings of a dragonfly, nature is full of margaritaceous finds.
 
-> _The young musician played the violin with deep ardor, captivating the entire audience._
+> _The shell's margaritaceous lining shimmered with rainbow colors under the bright sun._
 
 ### Britannica
 
-**outlet** _noun_ • //ˈaʊtˌlɛt//
+**framework** _noun_ • //ˈfreɪmˌwɜrk//
 
-Something that people use to express their emotions, creative energies, or talents.
+The basic underlying structure, design, or system of concepts that supports a larger enterprise or organization.
 
-> _Painting became her primary outlet for processing the grief of the past year._
+> _Researchers established a new methodological framework to analyze the complex socioeconomic data._
 
-_Similar: release, vent, channel_
+_Similar: structure, skeleton, scaffolding_  •  _Opposite: disorganization, chaos_
 
-> _"Artistic growth cannot happen in a vacuum; it requires a living, breathing outlet through which the soul might make itself known to the world."_
+> _"In this way, the moral framework of our republic is preserved not merely by parchment and ink, but by the vigilant conscience of each successive generation."_
 >
-> — **Oscar Wilde**, The Critic as Artist (1891)
+> — **Russell Kirk**, The Conservative Mind (1953)
 
 ### Merriam-Webster
 
-**labile** _adjective_ • /LAY-byle/
+**juncture** _noun_ • /JUNK-cher/
 
-Readily open to change
+An important point in a process or activity
 
-> _He's known for being somewhat labile, his moods seeming to change with the wind._
+> _“At this juncture in the editing process,” said Philip, “it is important that all facts have been double-checked and sources verified.”_
+>
+> _The city of Pittsburgh famously sits at the juncture of three rivers._
 
-> "The astonishing Laanstra-Corn does not play Hedvig purely as an innocent; there's something ... dangerous and emotionally labile in her shocked face ..." — Helen Shaw, The New Yorker, 18 Sept. 2025
+> “At certain junctures I perceive that my vocabulary and syntax are acquiring too Latinate a character, which makes my dashing the other way, towards the blunt straightforwardness of Norwegian, a welcome break.” — Geoffrey D. Morrison, Literary Hub, 12 May 2026
 
-_We are confident that you won't slip up or err in learning today's word, despite its etymology. Labile was borrowed into English from French and can be traced back (by way of Middle French labile, meaning "prone to err") to the Latin verb labi, meaning "to slip or fall." Indeed, the first sense of labile in English was "prone to slip, err, or lapse," but that use is now obsolete. Other labi descendants in English include collapse, elapse, and prolapse, as well as lapse itself._
+_In Robert Frost’s famous poem “The Road Not Taken,” the speaker recalls a fateful juncture in more than one sense. Juncture, which traces back to the Latin jungere (“to join”), was first used to refer to a place where two or more things are joined. In Frost’s poem, that place is where the speaker encounters “two roads diverged in a yellow wood,” as from another perspective the two roads are merging into one. The speaker also faces another, figurative juncture (“a point of time made critical by a concurrence of circumstances”), i.e., a point in time when they must choose which path to take. Although this sense of juncture diverged from its predecessors three centuries after the word’s first use in English, it is now, metaphorically speaking, the one most traveled by._
