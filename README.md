@@ -1,12 +1,12 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-14 02:24:52 UTC_
+_Updated: 2026-12-15 08:31:39 UTC_
 
-### Geminid Meteors over MAGIC Telescopes
+### Filaments on the Rotating Sun
 
-![Geminid Meteors over MAGIC Telescopes](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg)
+![Filaments on the Rotating Sun](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg)
 
-What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year's remarkably active Geminid meteor shower. This week, this year's Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streaks can be traced back to the shower's sky radiant in the constellation Gemini. Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely, traveling at the speed of light, cosmic gamma rays impacting Earth's atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST-1 and MAGIC telescopes, Earth-based gamma-ray observatories on the Canary Island of La Palma, Spain.
+Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “differential rotation”, meaning different parts rotate at different speeds. The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun's magnetic fields, powering flares and eruptions. By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.
 
 
 ---
@@ -15,38 +15,36 @@ What's crashing into Earth's atmosphere? Last December it was gamma rays from ac
 
 ### Dictionary.com
 
-**margaritaceous** _adjective_ • /[mahr-ger-i-tay-shuhs]/
+**tramontane** _adjective_ • /[truh-mon-tayn]/
 
-resembling mother-of-pearl; pearly
+relating to or coming from the other side of the mountains
 
-Mother-of-pearl is known for its shimmering, iridescent appearance, and there's a word for things that resemble it: margaritaceous. The word comes from margarita, the Latin word for "pearl," combined with the suffix -aceous, meaning "resembling." Whether it's an oyster shell or the wings of a dragonfly, nature is full of margaritaceous finds.
+Tramontane describes something related to or coming from the other side of the mountains, such as a strong wind. The word comes from Italian, built from Latin roots meaning "across" and "mountain." Whether wind or otherwise, tramontane is about what lies on the other side.
 
-> _The shell's margaritaceous lining shimmered with rainbow colors under the bright sun._
+> _Strong tramontane winds blew down from the high mountains into the valley below._
 
 ### Britannica
 
-**framework** _noun_ • //ˈfreɪmˌwɜrk//
+**frantic** _adjective_ • //ˈfræntɪk//
 
-The basic underlying structure, design, or system of concepts that supports a larger enterprise or organization.
+Wildly excited with fear, anxiety, or other strong emotion, often characterized by hurried, disordered activity.
 
-> _Researchers established a new methodological framework to analyze the complex socioeconomic data._
+> _She made a frantic search through the papers on her desk for the missing passport._
 
-_Similar: structure, skeleton, scaffolding_  •  _Opposite: disorganization, chaos_
+_Similar: frenzied, hysterical, panicked_  •  _Opposite: calm, serene, tranquil_
 
-> _"In this way, the moral framework of our republic is preserved not merely by parchment and ink, but by the vigilant conscience of each successive generation."_
+> _"And then, as if realizing the futility of their defense, they made a frantic rush for the boats, overturning the oars in their haste."_
 >
-> — **Russell Kirk**, The Conservative Mind (1953)
+> — **Jack London**, The Call of the Wild (1903)
 
 ### Merriam-Webster
 
-**juncture** _noun_ • /JUNK-cher/
+**quixotic** _adjective_ • /kwik-SAH-tik/
 
-An important point in a process or activity
+Foolishly impractical especially in the pursuit of ideals
 
-> _“At this juncture in the editing process,” said Philip, “it is important that all facts have been double-checked and sources verified.”_
->
-> _The city of Pittsburgh famously sits at the juncture of three rivers._
+> _Although they lived on opposite ends of the world, they shared quixotic dreams about the future._
 
-> “At certain junctures I perceive that my vocabulary and syntax are acquiring too Latinate a character, which makes my dashing the other way, towards the blunt straightforwardness of Norwegian, a welcome break.” — Geoffrey D. Morrison, Literary Hub, 12 May 2026
+> "'Everest: The Other Side' ... is the big-screen chronicle of [Jim] Morrison and [Hilaree] Nelson's mission. Theirs is a quixotic aspiration: climb the world's highest peak and then coast down." — Jake Coyle, The Chicago Daily Herald, 31 Oct. 2026
 
-_In Robert Frost’s famous poem “The Road Not Taken,” the speaker recalls a fateful juncture in more than one sense. Juncture, which traces back to the Latin jungere (“to join”), was first used to refer to a place where two or more things are joined. In Frost’s poem, that place is where the speaker encounters “two roads diverged in a yellow wood,” as from another perspective the two roads are merging into one. The speaker also faces another, figurative juncture (“a point of time made critical by a concurrence of circumstances”), i.e., a point in time when they must choose which path to take. Although this sense of juncture diverged from its predecessors three centuries after the word’s first use in English, it is now, metaphorically speaking, the one most traveled by._
+_If you guessed that quixotic has something to do with Don Quixote, you're absolutely right. The hero of Miguel de Cervantes' 17th-century Spanish novel El ingenioso hidalgo don Quijote de la Mancha (in English "The Ingenious Hidalgo Don Quixote of La Mancha") didn't change the world by tilting at windmills, but he did leave a linguistic legacy in English. The adjective quixotic is based on his name and has been used to describe unrealistic idealists since at least the early 18th century. The novel has given English other words as well. Dulcinea, the name of Quixote's beloved, has come to mean "mistress" or "sweetheart," and rosinante, which is sometimes used to refer to an old horse, comes from the name of the hero's less-than-gallant steed, Rocinante._
