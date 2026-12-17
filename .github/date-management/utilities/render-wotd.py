@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 render-wotd.py
-Fetates the curated multi-source Word of the Day from the Castles-in-the-Sky API
+Fetches the curated multi-source Word of the Day from the Castles-in-the-Sky API
 and formats the definitions, etymologies, examples, and enrichment quotes
 into the target staging Markdown file.
 """
@@ -67,6 +67,12 @@ def get_str(d: dict, key: str, default: str = "") -> str:
     return str(val).strip()
 
 
+def format_pronunciation(raw: str) -> str:
+    """Strip duplicate outer slashes or brackets before wrapping once in /.../."""
+    cleaned = raw.strip().strip("/").strip("[]").strip("/").strip()
+    return f"/{cleaned}/" if cleaned else ""
+
+
 def format_source_section(item: dict) -> list[str]:
     """Format a single dictionary entry based on its source-specific schema."""
     lines: list[str] = []
@@ -74,7 +80,7 @@ def format_source_section(item: dict) -> list[str]:
     source: str = get_str(item, "source", "Word of the Day")
     word: str = get_str(item, "word")
     pos: str = get_str(item, "partOfSpeech")
-    pronunciation: str = get_str(item, "pronunciation")
+    pronunciation: str = format_pronunciation(get_str(item, "pronunciation"))
     definition: str = get_str(item, "definition")
 
     # Section heading
@@ -87,7 +93,7 @@ def format_source_section(item: dict) -> list[str]:
         word_parts.append(f"_{pos}_")
     word_line: str = " ".join(word_parts)
     if pronunciation:
-        word_line += f" • /{pronunciation}/"
+        word_line += f" • {pronunciation}"
 
     lines.append(word_line)
     lines.append("")
