@@ -1,14 +1,16 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-17 17:10:55 UTC_
+_Updated: 2026-12-17 23:07:09 UTC_
 
 ### Geminids Between Winter Walnut Trees
 
-![Geminids Between Winter Walnut Trees](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg)
+![Geminids Between Winter Walnut Trees](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=900&fit=clip)
 
-Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere's winter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins, or you might look out for one of the next opportunities. Unusually for meteor showers, the Geminids are caused by dust grains from an asteroid, not by a comet. Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results. 
+_Credit: Eder Galway_
 
-Gallery:  Geminids Meteor Shower of 2026
+Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere's winter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins, or you might look out for one of the next opportunities. Unusually for meteor showers, the Geminids are caused by dust grains from an asteroid, not by a comet. Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results.
+
+_[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
 
 ---
@@ -17,7 +19,7 @@ Gallery:  Geminids Meteor Shower of 2026
 
 ### Dictionary.com
 
-**consopite** _verb_ • /[kahn-suh-pahyt]/
+**consopite** _verb_ • /kahn-suh-pahyt/
 
 make or help someone go to sleep or become calm
 
@@ -27,7 +29,7 @@ To consopite someone is to help them fall asleep or settle into a calmer state. 
 
 ### Britannica
 
-**provision** _noun_ • //prəˈvɪʒən//
+**provision** _noun_ • /prəˈvɪʒən/
 
 The act or process of supplying or providing something necessary or useful.
 
