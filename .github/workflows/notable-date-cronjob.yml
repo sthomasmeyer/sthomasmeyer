@@ -41,8 +41,8 @@ jobs:
           .github/date-management/render-notable-date.sh "$TARGET_FILE"
 
       - name: Append NASA APOD Content
-        # Fetches the daily APOD from science.nasa.gov and renders markdown.
-        # Supports both images and videos with clean formatting and graceful degradation.
+        # Fetches the daily APOD from apod-data.thomasmeyer.space (falling back
+        # to science.nasa.gov) and renders GitHub Camo-safe markdown.
         run: |
           python3 .github/date-management/utilities/render-nasa-apod.py "$TARGET_FILE"
 
