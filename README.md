@@ -1,12 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-16 20:13:50 UTC_
+_Updated: 2026-12-17 17:10:55 UTC_
 
-### LBN 777: the Baby Eagle Nebula
+### Geminids Between Winter Walnut Trees
 
-![LBN 777: the Baby Eagle Nebula](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png)
+![Geminids Between Winter Walnut Trees](https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg)
 
-From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula. It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula, for example, was seen by the Mayans as a cosmic fire of creation. The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see?
+Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere's winter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins, or you might look out for one of the next opportunities. Unusually for meteor showers, the Geminids are caused by dust grains from an asteroid, not by a comet. Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results. 
+
+Gallery:  Geminids Meteor Shower of 2026
 
 
 ---
@@ -15,36 +17,36 @@ From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as th
 
 ### Dictionary.com
 
-**escutcheon** _noun_ • /[ih-skuhch-uhn]/
+**consopite** _verb_ • /[kahn-suh-pahyt]/
 
-an ornamental or protective plate around a keyhole, door handle, etc.
+make or help someone go to sleep or become calm
 
-An escutcheon is an ornamental or protective plate fitted around a keyhole, door handle, or other hardware. It can add a decorative finishing touch while also protecting the surrounding surface from scratches and wear. Even a small detail like an escutcheon can make a door look a little more polished.
+To consopite someone is to help them fall asleep or settle into a calmer state. The word traces back to Latin consopire, meaning "to lull to sleep," so drowsiness has been built into this now-rare word from the start. The steady rocking of a train might consopite a passenger before they even realize they're getting drowsy.
 
-> _A polished brass escutcheon surrounded the old keyhole on the heavy front door._
+> _Soft classical music helped consopite the restless child after a long, busy day._
 
 ### Britannica
 
-**nuisance** _noun_ • //ˈnuː.səns//
+**provision** _noun_ • //prəˈvɪʒən//
 
-A person, thing, or situation that is annoying, bothersome, or causes trouble or problems.
+The act or process of supplying or providing something necessary or useful.
 
-> _The persistent buzzing of the mosquito proved to be a constant nuisance throughout the quiet evening._
+> _The treaty included a special provision for the protection of refugees._
 
-_Similar: annoyance, pest, vexation_  •  _Opposite: benefit, blessing, comfort_
+_Similar: supply, purveyance, furnishing_  •  _Opposite: denial, withholding_
 
-> _"If the law supposes that, said the magistrate, ... the law is a ass—a idiot. If that's the eye of the law, the law is a bachelor; and the worst I wish the law is, that his eye may be opened by be-coming a married man—for bachelors be a sort of bachelors that don't be generally knowin' what a nuisance is."_
+> _"It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest. We address ourselves, not to their humanity but to their self-love, and never talk to them of our own necessities but of their advantages. Nobody but a beggar chooses to depend chiefly upon the benevolence of his fellow-citizens. Even of this, however, the greater part arises from public provision made by the municipal laws."_
 >
-> — **Charles Dickens**, Oliver Twist (1838)
+> — **Adam Smith**, The Wealth of Nations (1776)
 
 ### Merriam-Webster
 
-**frisson** _noun_ • /free-SOHN (the second vowel is pronounced nasally)/
+**telegenic** _adjective_ • /tel-uh-JEN-ik/
 
-A sudden strong feeling or emotion
+Tending to look good or seem likable on television
 
-> _We felt a frisson of holiday cheer walking through the city park, which was festooned with whimsical decorations._
+> _Her favorite actor is so telegenic that he can make a bad series enjoyable._
 
-> “… a sweet romantic comedy, filled with laughs and the frisson of young love.” — Diane Urbani de la Paz, The Peninsula Daily News (Port Angeles, Washington), 18 Nov. 2026
+> “Charismatic, telegenic, and social-media-savvy, political influencers can be found across the ideological spectrum, but the most popular tend to cluster on the fringes.” — James Kirchick, Air Mail, 25 July 2026
 
-_A chill down one’s spine isn’t always a sensation of fear or suspense. As Daniel Marenco writes, “What is most exciting about literature is how much it surprises us and makes us fall in love. Poetry especially has this gift, the gift of provoking in us a frisson, a shiver, this capacity, like a bee, to put honey on the tip of our tongue, provoking that pleasant sensation of feeling and perceiving.” His relating of frisson and shiver is apt given that frisson comes from the French word for “shiver.” (Those familiar with shivering will note that it’s also apt that frisson traces back ultimately to Late Latin frīgēre, “to be cold.”) The key component of frisson is the suddenness of the strong feeling or emotion to which it refers. As feelings and emotions can be good, bad, and anything in between, “a frisson of” is commonly followed by such words as fear, anticipation, pleasure, danger and, most often, excitement._
+_Telegenic debuted in the 1930s, a melding of television with photogenic, “suitable for being photographed especially because of visual appeal.” The word photogenic had other, more technical meanings before it developed that one in the early decades of the 20th century, but the modern meaning led to the use of -genic of interest here: “suitable for production or reproduction by a given medium.” (That sense is also found in the rarer videogenic, a synonym of telegenic.) Telegenic may seem like a word that would primarily be used to describe people, but there is evidence of telegenic describing events (such as popular sports), objects, and responses. Occasionally, one even sees reference to a telegenic attitude, presence, charisma, or other intangible._
