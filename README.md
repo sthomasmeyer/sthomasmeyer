@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-17 23:07:09 UTC_
+_Updated: 2026-12-18 16:44:07 UTC_
 
-### Geminids Between Winter Walnut Trees
+### Candidate GRB Lens Pair
 
-![Geminids Between Winter Walnut Trees](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=900&fit=clip)
+![Candidate GRB Lens Pair](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=900&fit=clip)
 
-_Credit: Eder Galway_
+_Credit: NASA, Fermi Mission, Swift Mission; h/t: D. Palmer_
 
-Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere's winter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins, or you might look out for one of the next opportunities. Unusually for meteor showers, the Geminids are caused by dust grains from an asteroid, not by a comet. Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results.
+Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRBs -- again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato -- who found the pair using AI -- is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**consopite** _verb_ • /kahn-suh-pahyt/
+**pseudonymous** _adjective_ • /soo-don-uh-muhs/
 
-make or help someone go to sleep or become calm
+bearing a false or fictitious name
 
-To consopite someone is to help them fall asleep or settle into a calmer state. The word traces back to Latin consopire, meaning "to lull to sleep," so drowsiness has been built into this now-rare word from the start. The steady rocking of a train might consopite a passenger before they even realize they're getting drowsy.
+A pseudonymous work is published under an alias rather than its creator's real name. A writer might use a pseudonym, from roots meaning "false name," to obscure their identity, and pseudonymous describes what they've written. A pseudonymous book could become famous while its author's real name is forever unknown.
 
-> _Soft classical music helped consopite the restless child after a long, busy day._
+> _The insider published a pseudonymous essay to share secrets without revealing their true identity._
 
 ### Britannica
 
-**provision** _noun_ • /prəˈvɪʒən/
+**pensive** _adjective_ • /ˈpɛnsɪv/
 
-The act or process of supplying or providing something necessary or useful.
+Engaged in, involving, or reflecting deep or serious thought, often with a hint of sadness.
 
-> _The treaty included a special provision for the protection of refugees._
+> _She grew pensive as she looked out over the quiet, autumn landscape._
 
-_Similar: supply, purveyance, furnishing_  •  _Opposite: denial, withholding_
+_Similar: thoughtful, reflective, contemplative_  •  _Opposite: cheerful, thoughtless, carefree_
 
-> _"It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest. We address ourselves, not to their humanity but to their self-love, and never talk to them of our own necessities but of their advantages. Nobody but a beggar chooses to depend chiefly upon the benevolence of his fellow-citizens. Even of this, however, the greater part arises from public provision made by the municipal laws."_
+> _"I wandered lonely as a cloud / That floats on high o'er vales and hills, / When all at once I saw a crowd, / A host, of golden daffodils; / Beside the lake, beneath the trees, / Fluttering and dancing in the breeze. / ... / I gazed—and gazed—but little thought / What wealth the show to me had brought: / For oft, when on my couch I lie / In vacant or in pensive mood, / They flash upon that inward eye / Which is the bliss of solitude."_
 >
-> — **Adam Smith**, The Wealth of Nations (1776)
+> — **William Wordsworth**, I Wandered Lonely as a Cloud (1807)
 
 ### Merriam-Webster
 
-**telegenic** _adjective_ • /tel-uh-JEN-ik/
+**weasel word** _noun_ • /WEE-zul-WERD/
 
-Tending to look good or seem likable on television
+A word used to avoid being clear or direct
 
-> _Her favorite actor is so telegenic that he can make a bad series enjoyable._
+> _"Reorganization" is just a weasel word that the company is using to say that jobs are being eliminated._
 
-> “Charismatic, telegenic, and social-media-savvy, political influencers can be found across the ideological spectrum, but the most popular tend to cluster on the fringes.” — James Kirchick, Air Mail, 25 July 2026
+> "Let's cut to the chase: In the transportation sector, the defining word of the decade so far has been 'uncertainty.' Since the pandemic, industry experts have hedged their bets on everything from the economy to technology, waiting for things to play out and reluctant to make definitive statements because there is so much 'uncertainty.' Well, I'm just as sick of hearing this weasel word as you are." — John Hitch, Fleet Maintenance, 12 Oct. 2026
 
-_Telegenic debuted in the 1930s, a melding of television with photogenic, “suitable for being photographed especially because of visual appeal.” The word photogenic had other, more technical meanings before it developed that one in the early decades of the 20th century, but the modern meaning led to the use of -genic of interest here: “suitable for production or reproduction by a given medium.” (That sense is also found in the rarer videogenic, a synonym of telegenic.) Telegenic may seem like a word that would primarily be used to describe people, but there is evidence of telegenic describing events (such as popular sports), objects, and responses. Occasionally, one even sees reference to a telegenic attitude, presence, charisma, or other intangible._
+_Always look askance at a weasel word—that is, if you can recognize it for what it is. A weasel word is any word used to give the impression that everything is fine when the speaker is really trying to avoid answering a question, telling the truth, or taking the blame for something. The term, which dates to the turn of the 20th century, comes from a habit weasels are reputed to have of sucking the insides out of an egg without damaging the shell, so that an egg thus weasel-treated would look fine on the outside but would actually be empty and useless. Despite this unflattering reputation, however, furthered in no small part by William Shakespeare in Henry V ("To her unguarded nest the weasel … / Comes sneaking and so sucks her princely eggs"), weasels do not—and cannot, anatomically—suck eggs, preferring instead to bite the shell and then lick the contents as they ooze out._
