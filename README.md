@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-19 15:50:41 UTC_
+_Updated: 2026-12-20 16:03:58 UTC_
 
-### Pinhole Panorama Solargraph
+### Solstice: A Year of California Sunsets
 
-![Pinhole Panorama Solargraph](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=900&fit=clip)
+![Solstice: A Year of California Sunsets](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=900&fit=clip)
 
-_Credit: Anna Milovanova_
+_Credit: Aaron Wilhelm_
 
-The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21.
+Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice, and furthest north of west on the June solstice. Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere. Solar heating and stored energy in the Earth's surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**bordereau** _noun_ • /bawr-duh-roh/
+**snowbird** _noun_ • /snoh-burd/
 
-a detailed memo, especially one in which documents are listed
+a person who vacations in or moves to a warmer climate during cold weather
 
-A bordereau is a detailed memo, especially one that lists documents or records being handled together. It can serve as a kind of inventory, letting the recipient see what's included without sorting through every item individually. A bordereau can make a deskful of paperwork feel a lot more manageable.
+A snowbird is a person who spends the colder months in a warmer climate. When the word's metaphorical use first appeared in the 1920s, it described northern workers who migrated south for winter jobs; these days, it's more likely to be used for retirees escaping cold northern winters. When the temperatures start falling, a snowbird is ready to fly south.
 
-> _The clerk prepared a bordereau listing every invoice for the upcoming audit._
+> _The week after Halloween, the snowbirds packed their bags and headed south for sunny Arizona._
 
 ### Britannica
 
-**terra firma** _noun_ • /\ ˈter-ə-ˈfər-mə \/
+**embassy** _noun_ • /ˈɛmbəsi/
 
-Dry and solid ground as compared to the sea or air.
+The official residence or offices of an ambassador.
 
-> _After enduring a turbulent crossing through heavy storms, the exhausted sailors eagerly stepped off the deck and onto the welcoming embrace of terra firma._
+> _The diplomat sought refuge inside the guarded embassy as civil unrest erupted in the capital._
 
-_Similar: dry land, mainland, ground_  •  _Opposite: sea, water, air_
+_Similar: consulate, legation_
 
-> _"At length we perceived a faint blue line upon the horizon, which our captain joyfully announced to be terra firma, ending weeks of anxious navigation upon the open ocean."_
+> _"He went to the French embassy to secure the necessary paperwork for his prolonged stay abroad."_
 >
-> — **Daniel Defoe**, Robinson Crusoe (1719)
+> — **Charles Dickens**, A Tale of Two Cities (1859)
 
 ### Merriam-Webster
 
-**contiguous** _adjective_ • /kun-TIG-yuh-wus/
+**repartee** _noun_ • /rep-er-TEE/
 
-Touching along a boundary
+An exchange of clever statements and replies
 
-> _Studying abroad in France made it much cheaper for us to travel to contiguous countries._
+> _The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused._
 
-> “... the pair selected the Philly starting point because it was one of the few multistate stretches that offered mostly contiguous sidewalk, bike lanes, and trails. The route is somewhat of a Google Maps marvel. The duo spent two weeks in a real car charting their journey and dropping pins to generate a custom path.” — Dana Munro, The Philadelphia Inquirer, 1 Nov. 2026
+> “… [Salman] Rushdie’s comic touches are deftly managed, appearing as sharp satirical swipes or witty repartee. ‘You look like a man who is only waiting to die,’ says Junior to Senior, who in turn retorts: ‘That is better than looking, as you do, like a man who is still waiting to live.’” — Malcolm Forbes, The Los Angeles Times, 16 Nov. 2025
 
-_Time to get a little closer with contiguous, a word likely most familiar in the phrase “contiguous United States.” This region comprises the collective states within the U.S. that connect geographically by shared borders, as well as the nation’s capital, Washington D.C. Looking for a word to describe freestanding states like Hawaii and Alaska, or seabound territories along the lines of Guam and American Samoa? Contiguous has a direct antonym: noncontiguous. Both come from the Latin verb contingere, meaning “to be in contact with.”_
+_Dorothy Parker was known for her repartee. Upon hearing that former president Calvin Coolidge had died, the poet, short-story writer, screenwriter, and critic—famous for her biting wit—replied, “How can they tell?” The taciturn Coolidge, aka “Silent Cal,” obviously didn’t have a reputation for being the life of the party, but he could be counted on for the occasional one-liner, as when a Washington, D.C., hostess told him, “You must talk to me, Mr. President. I made a bet today that I could get more than two words out of you,” and he replied, “You lose.” Repartee, our word for a quick, sharp reply (and for skill with such replies) comes from the French repartie, of the same meaning. Repartie itself is formed from the French verb repartir, meaning “to retort.”_
