@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-20 16:03:58 UTC_
+_Updated: 2026-12-21 20:10:18 UTC_
 
-### Solstice: A Year of California Sunsets
+### NGC 1365: The Great Barred Spiral Galaxy
 
-![Solstice: A Year of California Sunsets](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=900&fit=clip)
+![NGC 1365: The Great Barred Spiral Galaxy](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=900&fit=clip)
 
-_Credit: Aaron Wilhelm_
+_Credit: Michele Hernandez Bayliss_
 
-Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice, and furthest north of west on the June solstice. Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere. Solar heating and stored energy in the Earth's surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.
+Have you heard of island universes? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365, called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly. However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies. The central bar is easily visible (compare it with the Whirlpool Galaxy), but this could be a double-barred galaxy. The bar drives gas into an accretion disk that feeds and spins up its central supermassive black hole. X-ray observations tell us that this black hole is spinning close to the speed of light. More recently, infrared observations pierced through the dust to show details of intense star formation at a rate 10 times higher than in our Milky Way. This galaxy is roughly 60 million light-years away from us, a faraway island in the cosmic ocean. Tomorrow's image: what's next?
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**snowbird** _noun_ • /snoh-burd/
+**lipogram** _noun_ • /lip-uh-gram/
 
-a person who vacations in or moves to a warmer climate during cold weather
+a written work composed of words chosen to avoid one or more specific letters of the alphabet
 
-A snowbird is a person who spends the colder months in a warmer climate. When the word's metaphorical use first appeared in the 1920s, it described northern workers who migrated south for winter jobs; these days, it's more likely to be used for retirees escaping cold northern winters. When the temperatures start falling, a snowbird is ready to fly south.
+A lipogram can be a poem, paragraph, or novel written while intentionally avoiding a particular letter. A famed French novel didn't include the letter E anywhere at all, not even once! One extremely common letter in our language cannot be found anywhere here. Can you figure out which one?
 
-> _The week after Halloween, the snowbirds packed their bags and headed south for sunny Arizona._
+> _His book is a lipogram because it avoids a particular glyph from start to finish._
 
 ### Britannica
 
-**embassy** _noun_ • /ˈɛmbəsi/
+**warmhearted** _adjective_ • /ˈwɔːrmˌhɑːrtɪd/
 
-The official residence or offices of an ambassador.
+Having or showing kindness, sympathy, and affection.
 
-> _The diplomat sought refuge inside the guarded embassy as civil unrest erupted in the capital._
+> _Her warmhearted welcome immediately put the nervous guests at ease._
 
-_Similar: consulate, legation_
+_Similar: affectionate, kindly, sympathetic_  •  _Opposite: cold, unfeeling, unkind_
 
-> _"He went to the French embassy to secure the necessary paperwork for his prolonged stay abroad."_
+> _"She was a woman of a warmhearted, benevolent disposition, who felt a deep interest in all her neighbours, and especially in all who were in any trouble or distress."_
 >
-> — **Charles Dickens**, A Tale of Two Cities (1859)
+> — **Elizabeth Gaskell**, The Life of Charlotte Brontë (1857)
 
 ### Merriam-Webster
 
-**repartee** _noun_ • /rep-er-TEE/
+**propitiate** _verb_ • /proh-PISH-ee-ayt/
 
-An exchange of clever statements and replies
+To appease
 
-> _The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused._
+> _Fans of the team wondered how to propitiate the football gods after yet another heartbreaking defeat._
 
-> “… [Salman] Rushdie’s comic touches are deftly managed, appearing as sharp satirical swipes or witty repartee. ‘You look like a man who is only waiting to die,’ says Junior to Senior, who in turn retorts: ‘That is better than looking, as you do, like a man who is still waiting to live.’” — Malcolm Forbes, The Los Angeles Times, 16 Nov. 2025
+> "Barely visible from Houston Street, its uppermost stories only coming into view a block to the west, the building can hardly offend lovers of the SANAA tower and has much that should propitiate the original museum's critics—namely, actual light and circulation, both of which were conspicuously absent before." — Ian Volner,  Architectural Record, 17 Apr. 2026
 
-_Dorothy Parker was known for her repartee. Upon hearing that former president Calvin Coolidge had died, the poet, short-story writer, screenwriter, and critic—famous for her biting wit—replied, “How can they tell?” The taciturn Coolidge, aka “Silent Cal,” obviously didn’t have a reputation for being the life of the party, but he could be counted on for the occasional one-liner, as when a Washington, D.C., hostess told him, “You must talk to me, Mr. President. I made a bet today that I could get more than two words out of you,” and he replied, “You lose.” Repartee, our word for a quick, sharp reply (and for skill with such replies) comes from the French repartie, of the same meaning. Repartie itself is formed from the French verb repartir, meaning “to retort.”_
+_Propitiate tends to suggest averting the anger or malevolence of a superior being. You might "appease" your hunger, but to speak more colorfully, you could "propitiate the gods of hunger." Propitiate comes from the Latin propitius, meaning "likely to have or produce good results" or "being a good omen." Another propitius descendent is the English adjective propitious, which shares the same meaning as its Latin forebear._
