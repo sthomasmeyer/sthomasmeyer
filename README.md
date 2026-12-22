@@ -1,14 +1,16 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-21 20:10:18 UTC_
+_Updated: 2026-12-22 17:56:09 UTC_
 
-### NGC 1365: The Great Barred Spiral Galaxy
+### Stars Dance and Sing with Gaia
 
-![NGC 1365: The Great Barred Spiral Galaxy](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=900&fit=clip)
+[![Stars Dance and Sing with Gaia](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=900&fit=clip)](https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/)
 
-_Credit: Michele Hernandez Bayliss_
+▶️ _[Watch today's Astronomy Video on NASA Science](https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/)_
 
-Have you heard of island universes? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365, called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly. However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies. The central bar is easily visible (compare it with the Whirlpool Galaxy), but this could be a double-barred galaxy. The bar drives gas into an accretion disk that feeds and spins up its central supermassive black hole. X-ray observations tell us that this black hole is spinning close to the speed of light. More recently, infrared observations pierced through the dust to show details of intense star formation at a rate 10 times higher than in our Milky Way. This galaxy is roughly 60 million light-years away from us, a faraway island in the cosmic ocean. Tomorrow's image: what's next?
+_Credit: ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho._
+
+How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) Proper motion is a star’s movement across the sky due to its true path through the Milky Way, and 2) Parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun. Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s parallax! The actual motion of these stars is tiny — like watching a smartphone from 1,000 km (621 miles) away — and has been amplified over 100,000 times for this video. For the 100 brightest stars, parallax is captured by slow audio pulses, and proper motion by chord loudness.
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +21,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**lipogram** _noun_ • /lip-uh-gram/
+**aficionado** _noun_ • /uh-fish-yuh-nah-doh/
 
-a written work composed of words chosen to avoid one or more specific letters of the alphabet
+an ardent devotee; fan, enthusiast
 
-A lipogram can be a poem, paragraph, or novel written while intentionally avoiding a particular letter. A famed French novel didn't include the letter E anywhere at all, not even once! One extremely common letter in our language cannot be found anywhere here. Can you figure out which one?
+An aficionado is an enthusiastic devotee of a particular subject or activity. The word came into English from Spanish, and its history is intertwined with bullfighting, but that semantic connection is all but gone now. Be careful if you bring up an aficionado's favorite pursuit, because you might be listening for a while.
 
-> _His book is a lipogram because it avoids a particular glyph from start to finish._
+> _As a jazz aficionado, Maria collects rare vinyl records from famous trumpet players._
 
 ### Britannica
 
-**warmhearted** _adjective_ • /ˈwɔːrmˌhɑːrtɪd/
+**engaged** _adjective_ • /ɪnˈɡeɪdʒd/
 
-Having or showing kindness, sympathy, and affection.
+Pledged to be married; betrothed.
 
-> _Her warmhearted welcome immediately put the nervous guests at ease._
+> _The newly engaged couple celebrated their announcement with close family and friends._
 
-_Similar: affectionate, kindly, sympathetic_  •  _Opposite: cold, unfeeling, unkind_
+_Similar: betrothed, affianced, pledged_  •  _Opposite: unengaged, single, free_
 
-> _"She was a woman of a warmhearted, benevolent disposition, who felt a deep interest in all her neighbours, and especially in all who were in any trouble or distress."_
+> _"She was nineteen, and the world was opening before her; she was engaged to be married to a young man whom she thought she loved."_
 >
-> — **Elizabeth Gaskell**, The Life of Charlotte Brontë (1857)
+> — **Henry James**, The Portrait of a Lady (1881)
 
 ### Merriam-Webster
 
-**propitiate** _verb_ • /proh-PISH-ee-ayt/
+**harbinger** _noun_ • /HAHR-bun-jer/
 
-To appease
+Something indicating that a future event will happen
 
-> _Fans of the team wondered how to propitiate the football gods after yet another heartbreaking defeat._
+> _The perfect end-of-year weather felt like a harbinger of great things to come in the new year._
 
-> "Barely visible from Houston Street, its uppermost stories only coming into view a block to the west, the building can hardly offend lovers of the SANAA tower and has much that should propitiate the original museum's critics—namely, actual light and circulation, both of which were conspicuously absent before." — Ian Volner,  Architectural Record, 17 Apr. 2026
+> “The recent unusually warm weather has left me pining for crisp autumn weather. So, while walking in my woods, I took some solace in the partridgeberries creeping over the forest floor, bright red and green, a harbinger of winter, when, against all odds, they will remain bright red and green.” — Susan Pike, The Portsmouth (New Hampshire) Herald, 6 Nov. 2026
 
-_Propitiate tends to suggest averting the anger or malevolence of a superior being. You might "appease" your hunger, but to speak more colorfully, you could "propitiate the gods of hunger." Propitiate comes from the Latin propitius, meaning "likely to have or produce good results" or "being a good omen." Another propitius descendent is the English adjective propitious, which shares the same meaning as its Latin forebear._
+_In J. R. R. Tolkien’s The Fellowship of the Ring, four hobbits—pursued by riders in black—seek safe harbor in the village of Bree. Unbeknownst to the hobbits, the innkeeper of The Prancing Pony, Butterbur, was made aware of their potential arrival by the wizard Gandalf some months prior (“... I was asked to look out for hobbits of the Shire ...”). When you consider the oldest, now-obsolete definitions of harbinger, there are multiple harbingers in this section of the tale. The first is Butterbur himself: coming from the Anglo-French herberger, meaning “to lodge, shelter, encamp,” harbinger was used as long ago as the 12th century to mean “one who provides lodgings.” Later on, harbinger was also used for a person sent ahead of a main party to seek lodgings. Those sent ahead would announce the approach of those following behind (the hobbits did not send Gandalf to Bree, but he did still herald their eventual arrival—making him a harbinger of sorts), which is how our modern sense of harbinger came to be used for someone or something which foretells a future event—such as how the hobbits’ arrival is a harbinger of the evil pursuing them and threatening all of Middle Earth._
