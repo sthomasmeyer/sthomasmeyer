@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-23 17:51:37 UTC_
+_Updated: 2026-12-24 17:39:53 UTC_
 
-### The Missing Corpse in SNR G156.2+5.7
+### A Christmas Tree Star Cluster in X-Rays
 
-![The Missing Corpse in SNR G156.2+5.7](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=900&fit=clip)
+![A Christmas Tree Star Cluster in X-Rays](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=900&fit=clip)
 
-_Credit: Beman Astrophotography_
+_Credit: X-ray: NASA/CXC/SAO; Optical: B. Meincke; Image Processing: NASA/CXC/SAO/L. Frattare_
 
-What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays. Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova, leaving behind a neutron star or black hole. Neither has been found. Was the central object expelled? Does this mean SNR G156.2+5.7 comes from a different type of supernova? Or is there a missing, faint corpse lurking in its center?
+Many lights on the Christmas Tree Star Cluster shine in X-rays. The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn. The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA's Chandra X-ray Observatory. (For a comparison, our Sun is about 4.5 billion years old.) The more massive and hotter a star is, the faster it evolves. Among the young stars in NGC 2264, there are B-type stars hotter than 10 thousand kelvins. Some of them change their brightness periodically over a few days in a pattern that can provide information about their internal composition or accretion from a companion star. These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights. Tomorrow's image: a snow angel
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**solivagant** _adjective_ • /soh-liv-uh-guhnt/
+**hark** _verb_ • /hahrk/
 
-characterized by solitary wandering or roving
+to listen attentively
 
-Solivagant describes wandering or roaming alone. Its Latin roots pair solus, meaning "alone," with a form related to vagari, "to wander," so the word's structure neatly lays out its meaning. A solivagant afternoon might involve driving around with no particular destination and nobody telling you where to go.
+To hark is to listen closely, especially when something deserves your attention. The word may sound old-fashioned today, but it rings out every December in the Christmas carol "Hark! The Herald Angels Sing." Thanks to one famous song, this antiquated word still gets an annual turn in the spotlight.
 
-> _The solivagant traveler preferred exploring quiet mountain trails with no one else around._
+> _Hark to the peaceful sound of rain tapping against the bedroom window._
 
 ### Britannica
 
-**maternal** _adjective_ • /məˈtɜːrnəl/
+**dormitory** _noun_ • /ˈdɔːrmɪtɔːri/
 
-Of or relating to a mother; having the qualities of a mother; motherly.
+A building primarily providing sleeping and living quarters for students on a school or university campus.
 
-> _She offered a gentle, maternal reassurance that instantly calmed the crying child._
+> _She walked back to her dormitory late at night, clutching a stack of library books._
 
-_Similar: motherly, maternalistic_  •  _Opposite: paternal, unmotherly_
+_Similar: residence hall, dorm, hostel_
 
-> _"She had all that maternal tenderness which is the best characteristic of her sex, and her heart was warm with affection for all her young."_
+> _"At Oxford, in the early morning, the quiet quadrangles and the tall stone dormitory facades held a solemn academic dignity."_
 >
-> — **Jane Austen**, Sense and Sensibility (1811)
+> — **James Joyce**, A Portrait of the Artist as a Young Man (1916)
 
 ### Merriam-Webster
 
-**possum** _noun_ • /PAH-sum/
+**advent** _noun_ • /AD-vent/
 
-A common omnivorous marsupial of North and Central America
+The time when something begins or arrives
 
-> _When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “play possum” meaning “to pretend to be asleep or dead.”_
+> _The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected._
 
-> “I get these possums that come through, so I have water dishes for the possums and skunks and whatever else is foraging around here at night. I just wanted to provide a little spot for wildlife to get food resources and water.” — Shea O’Keefe, quoted in The San Diego Union-Tribune, 17 Jan. 2026
+> “The truth is, though, that ever since the advent of farming, we have tended to exaggerate the threat posed to us by large predators such as big cats, wolves, and bears. Over thousands of years of history, our propaganda has repeatedly sought to portray ourselves as the plucky underdogs, surviving against huge physical odds by marshaling our intelligence and native cunning against the brute forces of nature.” — Roland Ennos, The Powerful Primate: How Controlling Energy Enabled Us to Build Civilization, 2026
 
-_Both possum and opossum date to the early 17th century. The word existed in (at least) two earlier forms—apossoun and opassom—and is from a Virginia Algonquian word whose exact form is now unknown, but is assumed to come from words meaning “white” and “dog, small animal.” The earlier forms, apossoun and opassom, eventually settled into opossum and, in a process known as aphesis—the loss of a short unaccented vowel at the beginning of a word—the variation possum. (Aphesis also gave us lone from alone.) Textbooks, encyclopedias, and science publications favor opossum, but when it comes to general speech and writing, possum is and has been the far more common choice. Both possum and opossum are also used for marsupials of Australia and New Guinea belonging to different taxonomic families (and also known as phalangers). While some people assert that phalangers are only properly called “possums” while the North American marsupials are only properly called “opossums,” such is not the case; both words are and may be used for the creatures of both areas._
+_Advent is all about arrival, and usually the arrival, or the coming into being or use, of something considered significant. For instance, advent is often used to herald seasons (“the advent of winter”) and when considering momentous changes in world history (“the advent of technology/democracy/electricity/agriculture”). The word advent traces back to the Latin verb advenīre meaning “to arrive,” which in turn comes from venīre, meaning “to come.” (Venīre is an ancestor of many an English word, including event, prevent, and invent.) It was first used in the 1100s for the period beginning four Sundays before Christmas that is observed by some Christians in preparation for the celebration of the arrival—that is, the birth—of Jesus Christ at Christmas._
