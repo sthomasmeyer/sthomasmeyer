@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-25 17:39:26 UTC_
+_Updated: 2026-12-26 16:49:21 UTC_
 
-### Star Forming Region S106: The Celestial Snow Angel
+### Starry Night by Jean-François Millet
 
-![Star Forming Region S106: The Celestial Snow Angel](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=900&fit=clip)
+![Starry Night by Jean-François Millet](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=900&fit=clip)
 
-_Credit: X-ray: NASA/CXC/SAO; Optical/Infrared: NASA/ESA/STScI/HST, NAOJ/Mauna Kea/Subaru; Image Processing: NASA/CXC/SAO/L. Frattare_
+_Credit: Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell_
 
-How does an angel get its wings? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 (S106), observed in visible light by NASA’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory. At the center there is a massive, hot star called IRS4 (Infrared Source 4). It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and turn into a neutron star or a black hole. For now, the ultraviolet light of this star ionizes the gas around it, which shines as an emission nebula, shaping the wings of the Celestial Snow Angel. Tomorrow's image: nuit étoilée
+An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His Starry Night was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century light pollution from Paris, the original City of Light. Millet wrote to his brother, "If only you knew how beautiful the night is... the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed." Later, Dutch artist Vincent van Gogh, an admirer of Millet's work, painted two moving starry nights.
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,38 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**tidings** _noun_ • /tahy-dingz/
+**iceblink** _noun_ • /ahys-blingk/
 
-news, information, or intelligence
+a yellowish glow caused by the reflection of light from sea ice
 
-Tidings are news or information brought from one person to another. The word remains familiar in the phrase "good tidings," helped along by generations of Christmas songs and greetings. This season gives tidings plenty of chances to arrive on a cheerful note.
+An iceblink is a yellowish glow in the sky caused by light reflecting off sea ice. For sailors in polar waters, it can reveal the presence of ice before the ice itself is visible on the horizon. An iceblink is a distant warning written in light.
 
-> _The messenger arrived at dusk with joyful tidings of peace from the front lines._
+> _Looking into the distance, the captain spotted a faint iceblink warning of dangerous ice fields._
 
 ### Britannica
 
-**zilch** _noun_ • /zɪltʃ/
+**inevitable** _adjective_ • /ɪnˈɛvɪtəbəl/
 
-A total lack of something; nothing.
+Incapable of being avoided, evaded, or thwarted; certain to happen.
 
-> _Despite studying all night for the exam, he realized he knew zilch about quantum mechanics when he opened the test booklet._
+> _Despite all our careful planning, change remains an inevitable part of life._
 
-_Similar: nothing, nil, nada_  •  _Opposite: everything, plenty_
+_Similar: unavoidable, inescapable, certain_  •  _Opposite: avoidable, preventable, uncertain_
 
-> _"You know zilch, Jon Snow."_
+> _"Change is the law of life. And those who look only to the past or present are certain to miss the future."_
 >
-> — **George R. R. Martin**, A Clash of Kings (1998)
+> — **John F. Kennedy**, Address to the General Assembly of the United Nations (September 25, 1961)
 
 ### Merriam-Webster
 
-**genial** _adjective_ • /JEEN-yul/
+**corollary** _noun_ • /KOR-uh-lair-ee/
 
-Cheerful and pleasant
+Something that naturally follows or results from another thing
 
-> _Their genial disposition was infectious even on a bad day._
->
-> _The new employees thoroughly enjoyed the genial vibe of the company holiday party._
+> _Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities._
 
-> “Genial and boisterous, [Kenan] Thompson has matured into a show-anchoring Everyman, all while mastering a razor-sharp underplaying style that counterbalances his performer’s urge to go big.” — Dennis Perkins and  Kevin Jacobsen, Entertainment Weekly, 26 Sept. 2026
+> "In our family, there were birthdays in February to help spread the love and the frosting around. You could absolutely not have a birthday celebration without a cake. A corollary to that rule was that the cake had to be homemade." — Anne Horrigan Geary, The Berkshire Eagle (Pittsfield, Massachusetts), 9 Feb. 2026
 
-_Warm, cheerful, and pleasant? That’s genial in a bottle, baby. Or at least (if such a declaration rubs you the wrong way) that’s the most common sense of genial. You may also be familiar with its closely related meaning of “favorable to growth or comfort” as in “what a girl wants most on vacation is to recline in the genial sunshine.” Or perhaps you’ve heard genial used to describe someone or something displaying or marked by genius, as in “who among us doesn’t appreciate genial insights embedded in a beautiful pop song”? After all, both genial and genius share an ancestor in the Latin word genius, meaning “a person’s disposition or inclination.” There are also older, now-obsolete senses of genial. When it first entered English from the Latin adjective genialis (“connected with marriage”) it shared that word’s matrimonial meaning. And at one time genial was also a synonym of native or inborn, describing things (such as musical talent) present or seemingly present in someone from birth._
+_Not ones to rest on our laurels, we are pleased to offer some flowery prose on the history of the word corollary—not because it is rhetorically elegant (though it may be) but because its history is related to flowers. Indeed, the seed of corollary was planted initially by the Latin noun corōlla meaning "small wreath of flowers," which later bloomed into another Latin noun, corōllārium, referring to a garland given as a reward as well as to a gratuity or an unsolicited payment. Just as one tips one's server at the conclusion of a meal, you might think of a modern-day corollary as something that naturally follows or accompanies something else in natural course. The formality of corollary is thanks to its formal roots: the word first figured in logical proofs as a term for a proposition that can be inferred immediately from something that's just been proved—the corollary follows logically as a result of the statement before it._
