@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-26 16:49:21 UTC_
+_Updated: 2026-12-27 17:20:01 UTC_
 
-### Starry Night by Jean-François Millet
+### Geminid Meteors over the Mangyu Waterfall
 
-![Starry Night by Jean-François Millet](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=900&fit=clip)
+![Geminid Meteors over the Mangyu Waterfall](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=900&fit=clip)
 
-_Credit: Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell_
+_Credit: Luo Hongyang_
 
-An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His Starry Night was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century light pollution from Paris, the original City of Light. Millet wrote to his brother, "If only you knew how beautiful the night is... the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed." Later, Dutch artist Vincent van Gogh, an admirer of Millet's work, painted two moving starry nights.
+Meteors have been flowing out from the constellation Gemini. This was expected, as mid-December is the time of the yearly Geminid Meteor Shower. Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province, China. The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the radiant toward the bright stars Pollux and Castor near the center of the top of the image center. The Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System. APOD Submissions
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,38 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**iceblink** _noun_ • /ahys-blingk/
+**agley** _adverb_ • /uh-glay/
 
-a yellowish glow caused by the reflection of light from sea ice
+off the right line; awry; wrong
 
-An iceblink is a yellowish glow in the sky caused by light reflecting off sea ice. For sailors in polar waters, it can reveal the presence of ice before the ice itself is visible on the horizon. An iceblink is a distant warning written in light.
+When something goes agley, it goes awry or strays from the intended course. The word fits neatly when a plan starts out well enough but takes an unexpected — and perhaps unfortunate — turn. A perfect picnic can go agley when the first drop of rain hits the blanket.
 
-> _Looking into the distance, the captain spotted a faint iceblink warning of dangerous ice fields._
+> _Our long-awaited road trip went agley when the car engine broke down unexpectedly._
 
 ### Britannica
 
-**inevitable** _adjective_ • /ɪnˈɛvɪtəbəl/
+**studious** _adjective_ • /ˈstjuːdiəs/
 
-Incapable of being avoided, evaded, or thwarted; certain to happen.
+Spent in or devoted to reading and the acquisition of knowledge; characterized by diligent study or careful attention.
 
-> _Despite all our careful planning, change remains an inevitable part of life._
+> _She maintained a studious routine throughout the semester to secure the top rank in her class._
 
-_Similar: unavoidable, inescapable, certain_  •  _Opposite: avoidable, preventable, uncertain_
+_Similar: diligent, scholarly, industrious_  •  _Opposite: idle, shiftless, inattentive_
 
-> _"Change is the law of life. And those who look only to the past or present are certain to miss the future."_
+> _"He was of a studious turn of mind, and spent most of his leisure hours in reading."_
 >
-> — **John F. Kennedy**, Address to the General Assembly of the United Nations (September 25, 1961)
+> — **Jane Austen**, Pride and Prejudice (1813)
 
 ### Merriam-Webster
 
-**corollary** _noun_ • /KOR-uh-lair-ee/
+**enhance** _verb_ • /in-HANSS/
 
-Something that naturally follows or results from another thing
+To increase or improve something
 
-> _Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities._
+> _You can enhance the flavor of the dish by using fresh herbs._
+>
+> _The newspaper company had hoped that including more full-color illustrations and adding extra news features would enhance its product and reverse the decline in circulation._
 
-> "In our family, there were birthdays in February to help spread the love and the frosting around. You could absolutely not have a birthday celebration without a cake. A corollary to that rule was that the cake had to be homemade." — Anne Horrigan Geary, The Berkshire Eagle (Pittsfield, Massachusetts), 9 Feb. 2026
+> “This work is too hard to do alone. I find it more gratifying to share a goal, enhance an idea through discussion, hear someone stir in another room, get the benefit of another person’s experience, consider a point of view different from my own, walk down the hall to ask a human being a question instead of the internet—anything that casually arises, just because I can.” — Samantha Paige Rosen, Literary Hub, 17 July 2026
 
-_Not ones to rest on our laurels, we are pleased to offer some flowery prose on the history of the word corollary—not because it is rhetorically elegant (though it may be) but because its history is related to flowers. Indeed, the seed of corollary was planted initially by the Latin noun corōlla meaning "small wreath of flowers," which later bloomed into another Latin noun, corōllārium, referring to a garland given as a reward as well as to a gratuity or an unsolicited payment. Just as one tips one's server at the conclusion of a meal, you might think of a modern-day corollary as something that naturally follows or accompanies something else in natural course. The formality of corollary is thanks to its formal roots: the word first figured in logical proofs as a term for a proposition that can be inferred immediately from something that's just been proved—the corollary follows logically as a result of the statement before it._
+_When enhance was first used in English in the 14th century, it literally meant “to raise,” in other words to lift something higher. That sense, though now obsolete, provides a clue about the origins of the word. Enhance, which was spelled enhauncen in Middle English, comes from Anglo-French enhaucer or enhauncer (“to raise”), which can be traced back to the Latin altus (“high”). Although enhance initially applied only to physically lifting things, it developed an additional and less literal sense of “to exalt especially in rank or spirit,” and quickly acquired extended figurative senses for raising the value or attractiveness of something or someone._
