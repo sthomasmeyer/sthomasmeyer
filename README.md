@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-27 17:20:01 UTC_
+_Updated: 2026-12-28 21:26:51 UTC_
 
-### Geminid Meteors over the Mangyu Waterfall
+### Moon Corona, Halo, and Arcs over Manitoba
 
-![Geminid Meteors over the Mangyu Waterfall](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=900&fit=clip)
+![Moon Corona, Halo, and Arcs over Manitoba](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=900&fit=clip)
 
-_Credit: Luo Hongyang_
+_Credit: Brent Mckean_
 
-Meteors have been flowing out from the constellation Gemini. This was expected, as mid-December is the time of the yearly Geminid Meteor Shower. Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province, China. The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the radiant toward the bright stars Pollux and Castor near the center of the top of the image center. The Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System. APOD Submissions
+Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction, reflection, and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of our Moon into a menagerie of other-worldly halos and arcs. The featured scene was captured with three combined exposures in 2020 on a cold winter morning in Manitoba, Canada. The colorful rings are a corona caused by diffraction by small drops of water or ice near the direction of the Moon. Outside of that, a 22-degree halo was created by moonlight refracting through six-sided cylindrical ice crystals. To the sides are moon dogs, caused by light refracting through thin, flat, six-sided ice platelets as they flittered toward the ground. Visible at the top and bottom of the 22-degree halo are upper and lower tangent arcs, created by moonlight refracting through nearly horizontal hexagonal ice cylinders. A few minutes later, from a field just off the road to work, the halo and arcs had disappeared, the sky had returned to normal -- with the exception of a single faint moon dog. Jigsaw Challenge: Astronomy Puzzle of the Day
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,38 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**agley** _adverb_ • /uh-glay/
+**voluntell** _verb_ • /vahl-uhn-tel/
 
-off the right line; awry; wrong
+to pressure someone into doing a task or role that is supposedly voluntary
 
-When something goes agley, it goes awry or strays from the intended course. The word fits neatly when a plan starts out well enough but takes an unexpected — and perhaps unfortunate — turn. A perfect picnic can go agley when the first drop of rain hits the blanket.
+To voluntell someone is to pressure them into taking on a task or role that's supposedly voluntary...but maybe not so much. The word blends volunteer with tell, combining the pleasant idea of volunteering with the not-so-pleasant feeling of being told what to do. If your name is already next to "main dish" on the potluck's sign-up sheet before you even had a chance to look at it, congrats — you've been voluntold.
 
-> _Our long-awaited road trip went agley when the car engine broke down unexpectedly._
+> _He decided to voluntell his brother to make the toast at their father's retirement party._
 
 ### Britannica
 
-**studious** _adjective_ • /ˈstjuːdiəs/
+**melodramatic** _adjective_ • /ˌmɛlədrəˈmætɪk/
 
-Spent in or devoted to reading and the acquisition of knowledge; characterized by diligent study or careful attention.
+Characterized by excessive, exaggerated, or theatrical emotion.
 
-> _She maintained a studious routine throughout the semester to secure the top rank in her class._
+> _Her reaction to the minor inconvenience felt entirely melodramatic._
 
-_Similar: diligent, scholarly, industrious_  •  _Opposite: idle, shiftless, inattentive_
+_Similar: theatrical, exaggerated, histrionic_  •  _Opposite: understated, restrained, calm_
 
-> _"He was of a studious turn of mind, and spent most of his leisure hours in reading."_
+> _"He was prone to the most melodramatic outbursts whenever his plans were slightly delayed, pacing the floor as if the world were ending."_
 >
-> — **Jane Austen**, Pride and Prejudice (1813)
+> — **Edith Wharton**, The Age of Innocence (1920)
 
 ### Merriam-Webster
 
-**enhance** _verb_ • /in-HANSS/
+**umbra** _noun_ • /UM-bruh/
 
-To increase or improve something
+A conical shadow from a celestial body
 
-> _You can enhance the flavor of the dish by using fresh herbs._
->
-> _The newspaper company had hoped that including more full-color illustrations and adding extra news features would enhance its product and reverse the decline in circulation._
+> _During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon._
 
-> “This work is too hard to do alone. I find it more gratifying to share a goal, enhance an idea through discussion, hear someone stir in another room, get the benefit of another person’s experience, consider a point of view different from my own, walk down the hall to ask a human being a question instead of the internet—anything that casually arises, just because I can.” — Samantha Paige Rosen, Literary Hub, 17 July 2026
+> “A lunar eclipse occurs when the Earth’s shadow, or umbra, falls upon the moon. When the umbra darkens the entire lunar orb, it creates a total lunar eclipse. But when there is a portion of the moon that remains outside Earth’s umbra, it’s called a partial lunar eclipse. This week’s event will be a partial lunar eclipse, but it will be near-total, with Earth’s shadow covering 96% of the moon.” — Amen Galinato, CNN, 27 Aug. 2026
 
-_When enhance was first used in English in the 14th century, it literally meant “to raise,” in other words to lift something higher. That sense, though now obsolete, provides a clue about the origins of the word. Enhance, which was spelled enhauncen in Middle English, comes from Anglo-French enhaucer or enhauncer (“to raise”), which can be traced back to the Latin altus (“high”). Although enhance initially applied only to physically lifting things, it developed an additional and less literal sense of “to exalt especially in rank or spirit,” and quickly acquired extended figurative senses for raising the value or attractiveness of something or someone._
+_The Latin word umbra (“shade, shadow”) has given English a range of words in addition to umbra itself. An umbrella can provide us with shade from the sun. So can an umbrageous tree. (In this case, umbrageous means “affording shade.”) The connection to shade or shadow in other umbra words is less obvious. When we say someone takes umbrage, we mean they take offense (as to someone throwing shade at them, for instance), but in times past people used the word as a synonym of shade or shadow. These two senses of umbrage influenced umbrageous, which can also mean “inclined to take offense easily.”_
