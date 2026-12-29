@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-28 21:26:51 UTC_
+_Updated: 2026-12-29 18:44:46 UTC_
 
-### Moon Corona, Halo, and Arcs over Manitoba
+### The Rings and Moons of Uranus
 
-![Moon Corona, Halo, and Arcs over Manitoba](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=900&fit=clip)
+![The Rings and Moons of Uranus](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=900&fit=clip)
 
-_Credit: Brent Mckean_
+_Credit: NASA, ESA, CSA, STScI_
 
-Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction, reflection, and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of our Moon into a menagerie of other-worldly halos and arcs. The featured scene was captured with three combined exposures in 2020 on a cold winter morning in Manitoba, Canada. The colorful rings are a corona caused by diffraction by small drops of water or ice near the direction of the Moon. Outside of that, a 22-degree halo was created by moonlight refracting through six-sided cylindrical ice crystals. To the sides are moon dogs, caused by light refracting through thin, flat, six-sided ice platelets as they flittered toward the ground. Visible at the top and bottom of the 22-degree halo are upper and lower tangent arcs, created by moonlight refracting through nearly horizontal hexagonal ice cylinders. A few minutes later, from a field just off the road to work, the halo and arcs had disappeared, the sky had returned to normal -- with the exception of a single faint moon dog. Jigsaw Challenge: Astronomy Puzzle of the Day
+“O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light. Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope. The moons around Uranus, our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion. These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe’s observations of the motion of Solar System planets and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**voluntell** _verb_ • /vahl-uhn-tel/
+**chandler** _noun_ • /chand-ler/
 
-to pressure someone into doing a task or role that is supposedly voluntary
+a person who makes or sells candles
 
-To voluntell someone is to pressure them into taking on a task or role that's supposedly voluntary...but maybe not so much. The word blends volunteer with tell, combining the pleasant idea of volunteering with the not-so-pleasant feeling of being told what to do. If your name is already next to "main dish" on the potluck's sign-up sheet before you even had a chance to look at it, congrats — you've been voluntold.
+A chandler is someone who makes or sells candles. In earlier centuries, chandlers supplied an indispensable source of household light before electricity became widespread. A chandler's handiwork once helped keep the darkness at bay when little else could.
 
-> _He decided to voluntell his brother to make the toast at their father's retirement party._
+> _The villagers bought brightly colored tapers directly from the skilled chandler down the street._
 
 ### Britannica
 
-**melodramatic** _adjective_ • /ˌmɛlədrəˈmætɪk/
+**preposterous** _adjective_ • /pri-ˈpäs-t(ə-)rəs/
 
-Characterized by excessive, exaggerated, or theatrical emotion.
+Contrary to nature, reason, or common sense; utterly absurd or ridiculous.
 
-> _Her reaction to the minor inconvenience felt entirely melodramatic._
+> _It seemed preposterous that anyone would decline such a generous and timely offer._
 
-_Similar: theatrical, exaggerated, histrionic_  •  _Opposite: understated, restrained, calm_
+_Similar: absurd, ridiculous, ludicrous_  •  _Opposite: reasonable, sensible, rational_
 
-> _"He was prone to the most melodramatic outbursts whenever his plans were slightly delayed, pacing the floor as if the world were ending."_
+> _"If any man should think this position so strange and preposterous, as not to deserve the troubling of ourselves with any answer to it, I would desire him to consider what reason he hath to think it strange."_
 >
-> — **Edith Wharton**, The Age of Innocence (1920)
+> — **John Locke**, An Essay Concerning Human Understanding (1690)
 
 ### Merriam-Webster
 
-**umbra** _noun_ • /UM-bruh/
+**stoic** _adjective_ • /STOH-ik/
 
-A conical shadow from a celestial body
+Showing no emotion especially in response to pain or distress
 
-> _During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon._
+> _He remained stoic even as his manager reprimanded him in front of his colleagues._
 
-> “A lunar eclipse occurs when the Earth’s shadow, or umbra, falls upon the moon. When the umbra darkens the entire lunar orb, it creates a total lunar eclipse. But when there is a portion of the moon that remains outside Earth’s umbra, it’s called a partial lunar eclipse. This week’s event will be a partial lunar eclipse, but it will be near-total, with Earth’s shadow covering 96% of the moon.” — Amen Galinato, CNN, 27 Aug. 2026
+> "The action star has been honing his tough, stoic hero bit for going on 25 years. Sometimes he lets his British cheekiness show, but for the most part, he's the taciturn center in the eye of the storm, with his sleek, aerodynamic bald head and lethally efficient combat style." — Katie Walsh, The Hartford (Connecticut) Courant, 25 Aug. 2026
 
-_The Latin word umbra (“shade, shadow”) has given English a range of words in addition to umbra itself. An umbrella can provide us with shade from the sun. So can an umbrageous tree. (In this case, umbrageous means “affording shade.”) The connection to shade or shadow in other umbra words is less obvious. When we say someone takes umbrage, we mean they take offense (as to someone throwing shade at them, for instance), but in times past people used the word as a synonym of shade or shadow. These two senses of umbrage influenced umbrageous, which can also mean “inclined to take offense easily.”_
+_The familiar phrase "keep calm and carry on" would have made a lot of sense to the philosopher Zeno of Citium, born in Cyprus in the 4th century B.C.E. As a young man, Zeno traveled to Athens and studied with the important philosophers of the day, among them two influential Cynics. He eventually arrived at his own philosophy and began teaching at a public hall called the Stoa Poikile. Zeno's philosophy, Stoicism, took its name from the hall where he taught; it preached self-control, fortitude, and justice, and that passion was the cause of all evil. By the 14th century, English speakers had adopted the noun stoic as a general term for anyone able to face adversity calmly and without excess emotion, and by the 15th century, stoic was being used as an adjective to describe that same kind of person._
