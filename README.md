@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-29 18:44:46 UTC_
+_Updated: 2026-12-30 22:58:20 UTC_
 
-### The Rings and Moons of Uranus
+### Geminids Above the Road to a New Year
 
-![The Rings and Moons of Uranus](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=900&fit=clip)
+![Geminids Above the Road to a New Year](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=900&fit=clip)
 
-_Credit: NASA, ESA, CSA, STScI_
+_Credit: Likai Lin_
 
-“O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light. Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope. The moons around Uranus, our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion. These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe’s observations of the motion of Solar System planets and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?
+How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids. For the Geminids, the parent body is asteroid 3200 Phaethon. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the Carina Nebula and the Milky Way add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles from the Sun, cosmic rays from supernovas and black holes, and heaps of neutrinos from many sources. Look for more meteor showers in the New Year! The Quadrantids will peak around January 3rd with limited interference from moonlight.
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,36 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**chandler** _noun_ • /chand-ler/
+**iniquitous** _adjective_ • /ih-nik-wi-tuhs/
 
-a person who makes or sells candles
+characterized by injustice or wickedness
 
-A chandler is someone who makes or sells candles. In earlier centuries, chandlers supplied an indispensable source of household light before electricity became widespread. A chandler's handiwork once helped keep the darkness at bay when little else could.
+Iniquitous describes something marked by serious injustice or evil. The word is stronger than simply "unfair," suggesting conduct that crosses a moral line rather than merely leaving someone dissatisfied. If a villain's evil schemes go well beyond ordinary mischief, iniquitous may fit the bill.
 
-> _The villagers bought brightly colored tapers directly from the skilled chandler down the street._
+> _The greedy baron devised an iniquitous plan to steal basic necessities from the struggling townsfolk._
 
 ### Britannica
 
-**preposterous** _adjective_ • /pri-ˈpäs-t(ə-)rəs/
+**metaphor** _noun_ • /ˈmɛtəˌfɔːr/
 
-Contrary to nature, reason, or common sense; utterly absurd or ridiculous.
+A figure of speech in which a word or phrase is applied to an object or action to which it is not literally applicable in order to suggest a likeness.
 
-> _It seemed preposterous that anyone would decline such a generous and timely offer._
+> _As the debate intensified, the politician's soaring rhetoric became a powerful metaphor for national renewal._
 
-_Similar: absurd, ridiculous, ludicrous_  •  _Opposite: reasonable, sensible, rational_
+_Similar: figure of speech, symbol, tropes_
 
-> _"If any man should think this position so strange and preposterous, as not to deserve the troubling of ourselves with any answer to it, I would desire him to consider what reason he hath to think it strange."_
+> _"Language is the amber in which a thousand precious and strange thoughts have been safely embedded. They preserve the language; they hold the thoughts captive and safe. The word is the metaphor, but the idea is the truth."_
 >
-> — **John Locke**, An Essay Concerning Human Understanding (1690)
+> — **Richard Chenevix Trench**, English Past and Present (1855)
 
 ### Merriam-Webster
 
-**stoic** _adjective_ • /STOH-ik/
+**babel** _noun_ • /BAY-bul/
 
-Showing no emotion especially in response to pain or distress
+A confused mixture of sounds or voices
 
-> _He remained stoic even as his manager reprimanded him in front of his colleagues._
+> _The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation._
 
-> "The action star has been honing his tough, stoic hero bit for going on 25 years. Sometimes he lets his British cheekiness show, but for the most part, he's the taciturn center in the eye of the storm, with his sleek, aerodynamic bald head and lethally efficient combat style." — Katie Walsh, The Hartford (Connecticut) Courant, 25 Aug. 2026
+> “These days, we are constantly kept swirling around, caught in a babel of electronic voices coming out of the ether. Communicating isn’t what it used to be, and at some point we’re all just left hanging on.” — Barry Wallace, The South Marion Citizen (Ocala, Florida), 11 Sept. 2026
 
-_The familiar phrase "keep calm and carry on" would have made a lot of sense to the philosopher Zeno of Citium, born in Cyprus in the 4th century B.C.E. As a young man, Zeno traveled to Athens and studied with the important philosophers of the day, among them two influential Cynics. He eventually arrived at his own philosophy and began teaching at a public hall called the Stoa Poikile. Zeno's philosophy, Stoicism, took its name from the hall where he taught; it preached self-control, fortitude, and justice, and that passion was the cause of all evil. By the 14th century, English speakers had adopted the noun stoic as a general term for anyone able to face adversity calmly and without excess emotion, and by the 15th century, stoic was being used as an adjective to describe that same kind of person._
+_The story of the Tower of Babel comes from the Bible, specifically, Genesis 11:4-9. It describes an attempt by Noah’s descendants to build a giant tower that would reach to heaven. God interrupted the project, however, by causing the builders to begin speaking different languages. Construction of the tower ceased, and the people were dispersed over the earth. The account of the Tower of Babel, which may have been inspired by an actual tower in Babylonia, is generally read as an attempt to explain the diversity of languages. The story has also given English a word for any situation that calls to mind the noisy chaos that would surely have ensued as the workers first tried to communicate using different languages._
