@@ -1,14 +1,14 @@
 # NASA Astronomy Picture of the Day
 
-_Updated: 2026-12-30 22:58:20 UTC_
+_Updated: 2026-12-31 18:37:16 UTC_
 
-### Geminids Above the Road to a New Year
+### A Year of Launches
 
-![Geminids Above the Road to a New Year](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=900&fit=clip)
+![A Year of Launches](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=900&fit=clip)
 
-_Credit: Likai Lin_
+_Credit: Steven Madow_
 
-How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids. For the Geminids, the parent body is asteroid 3200 Phaethon. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the Carina Nebula and the Milky Way add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles from the Sun, cosmic rays from supernovas and black holes, and heaps of neutrinos from many sources. Look for more meteor showers in the New Year! The Quadrantids will peak around January 3rd with limited interference from moonlight.
+Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more. In contrast, today's featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando, Florida, USA. There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that protected the equipment from the weather and automatically checked the launch schedule. The foreground view shows Lake Eola, looking toward the Space Coast launch pads, a little over 80 km away. Many of these launches carried communications satellites into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a happy New Year!
 
 _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomasmeyer.space)_
 
@@ -19,36 +19,38 @@ _[Explore 31 years of APOD in the Chronological Observatory](https://apod.thomas
 
 ### Dictionary.com
 
-**iniquitous** _adjective_ • /ih-nik-wi-tuhs/
+**Hogmanay** _noun_ • /hog-muh-nay/
 
-characterized by injustice or wickedness
+a gift given on New Year's Eve
 
-Iniquitous describes something marked by serious injustice or evil. The word is stronger than simply "unfair," suggesting conduct that crosses a moral line rather than merely leaving someone dissatisfied. If a villain's evil schemes go well beyond ordinary mischief, iniquitous may fit the bill.
+A Hogmanay is a gift given on New Year's Eve in Scottish tradition. In earlier times, children would go from door to door asking neighbors for a Hogmanay to help mark the occasion — and maybe some still do! It's a nice word to have in your vocabulary as we head into the new year.
 
-> _The greedy baron devised an iniquitous plan to steal basic necessities from the struggling townsfolk._
+> _She wrapped a small Hogmanay to give to her neighbor on New Year's Eve._
 
 ### Britannica
 
-**metaphor** _noun_ • /ˈmɛtəˌfɔːr/
+**supportive** _adjective_ • /səˈpɔːrtɪv/
 
-A figure of speech in which a word or phrase is applied to an object or action to which it is not literally applicable in order to suggest a likeness.
+Providing encouragement, approval, or emotional and practical help.
 
-> _As the debate intensified, the politician's soaring rhetoric became a powerful metaphor for national renewal._
+> _Her colleagues remained remarkably supportive throughout the difficult transition._
 
-_Similar: figure of speech, symbol, tropes_
+_Similar: encouraging, helpful, accommodating_  •  _Opposite: unhelpful, critical, undermining_
 
-> _"Language is the amber in which a thousand precious and strange thoughts have been safely embedded. They preserve the language; they hold the thoughts captive and safe. The word is the metaphor, but the idea is the truth."_
+> _"The great strength of our ideal is that we are willing to be supportive of those who struggle, recognizing that a society is judged by how it treats its most vulnerable."_
 >
-> — **Richard Chenevix Trench**, English Past and Present (1855)
+> — **Martin Luther King Jr.**, A Call to Conscience: The Landmark Speeches of Dr. Martin Luther King, Jr. (1963)
 
 ### Merriam-Webster
 
-**babel** _noun_ • /BAY-bul/
+**auspicious** _adjective_ • /aw-SPISH-us/
 
-A confused mixture of sounds or voices
+Showing or suggesting that future success is likely
 
-> _The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation._
+> _The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature._
+>
+> _The high school gymnast had quite the auspicious year, taking gold or silver in nearly every competition._
 
-> “These days, we are constantly kept swirling around, caught in a babel of electronic voices coming out of the ether. Communicating isn’t what it used to be, and at some point we’re all just left hanging on.” — Barry Wallace, The South Marion Citizen (Ocala, Florida), 11 Sept. 2026
+> “Smyth’s sole Friday 13th wedding, in September 2013, was the first she ever photographed—and it kickstarted her career. But for many businesses, the date is not so auspicious. From weddings to flights, job interviews to elective surgeries, many people avoid booking anything of significance on this date, believing it to be bad luck.” — Leah Harper, The Guardian (London), 13 Nov. 2026
 
-_The story of the Tower of Babel comes from the Bible, specifically, Genesis 11:4-9. It describes an attempt by Noah’s descendants to build a giant tower that would reach to heaven. God interrupted the project, however, by causing the builders to begin speaking different languages. Construction of the tower ceased, and the people were dispersed over the earth. The account of the Tower of Babel, which may have been inspired by an actual tower in Babylonia, is generally read as an attempt to explain the diversity of languages. The story has also given English a word for any situation that calls to mind the noisy chaos that would surely have ensued as the workers first tried to communicate using different languages._
+_Some word knowledge to crow about: auspicious comes from the Latin auspex, which literally means “bird seer” (from the words avis, meaning “bird,” and specere, meaning “to look at”). In ancient Rome, these “bird seers” were priests or augurs who studied the flight and feeding patterns of birds, then delivered prophecies based on their observations. The right combination of bird behavior indicated favorable conditions, but the wrong patterns spelled trouble. The English noun auspice, which originally referred to this practice of observing birds to discover omens, also comes from the Latin auspex. Today, the plural form auspices is often used with the meaning “kindly support and guidance.”_
